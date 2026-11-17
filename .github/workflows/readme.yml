@@ -1,0 +1,58 @@
+name: README links and badges
+
+# After each release the README download buttons point straight at the new .dmg,
+# and the per-product download/version badges are recounted.
+# Badge data lives on the separate `badges` branch so the counters do not clutter main.
+on:
+  release:
+    types: [published, edited, deleted]
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: readme-badges
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Count downloads and refresh links
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 .github/scripts/update_readme.py "$RUNNER_TEMP/badges"
+
+      - name: Commit README links
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet -- README.md README.ru.md; then
+            git add README.md README.ru.md
+            git commit -m "README: ссылки на последние выпуски"
+            git push origin HEAD:main
+          fi
+
+      - name: Publish badge data
+        run: |
+          if git ls-remote --exit-code --heads origin badges >/dev/null; then
+            git fetch --depth=1 origin badges
+            git switch -C badges FETCH_HEAD
+          else
+            git switch --orphan badges
+            git rm -rf --quiet . || true
+          fi
+          git clean -fdxq
+          cp "$RUNNER_TEMP"/badges/*.json .
+          git add -A
+          if ! git diff --cached --quiet; then
+            git commit -m "Счётчики загрузок"
+            git push origin badges
+          fi

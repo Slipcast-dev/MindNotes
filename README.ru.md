@@ -1,18 +1,73 @@
-# MindNotes
+<p align="center">
+  <img src=".github/assets/banner-ru.svg" alt="MindNotes — личная база знаний для Mac" width="100%">
+</p>
 
-[English](README.md) · **Русский**
+<p align="center">
+  <a href="https://github.com/Slipcast-dev/MindNotes/stargazers"><img src="https://img.shields.io/github/stars/Slipcast-dev/MindNotes?style=flat-square&logo=github&label=%D0%97%D0%B2%D1%91%D0%B7%D0%B4%D1%8B&color=E9DFC8&labelColor=1B1220" alt="Звёзды"></a>
+  <a href="https://github.com/Slipcast-dev/MindNotes/releases"><img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&logo=icloud&logoColor=white&label=%D0%A1%D0%BA%D0%B0%D1%87%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Ftotal-downloads.json" alt="Всего скачиваний"></a>
+  <a href="https://github.com/Slipcast-dev/MindNotes/releases/latest"><img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=MindNotes&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fapp-version.json" alt="Последняя версия"></a>
+  <img src="https://img.shields.io/badge/macOS-15%2B-2A1630?style=flat-square&logo=apple&logoColor=white&labelColor=1B1220" alt="macOS 15+">
+  <img src="https://img.shields.io/badge/Apple%20Silicon-native-2A1630?style=flat-square&labelColor=1B1220" alt="Apple Silicon">
+</p>
 
-[![Последняя версия](https://img.shields.io/github/v/release/Slipcast-dev/MindNotes-Releases?label=%D0%92%D0%B5%D1%80%D1%81%D0%B8%D1%8F&color=blue)](https://github.com/Slipcast-dev/MindNotes-Releases/releases/latest)
+<p align="center"><a href="README.md">English</a> · <b>Русский</b></p>
 
-Личная локальная база знаний для Mac: страницы, блочный редактор, поиск, ссылки и базы данных в стиле Notion. Данные остаются на этом Mac, аккаунт не нужен.
+<p align="center">
+  Личная локальная база знаний для Mac: страницы, блочный редактор, поиск, ссылки и базы данных в стиле Notion.<br>
+  Данные остаются на этом Mac, аккаунт не нужен.
+</p>
 
-**Скачать:** [MindNotes — последний выпуск](https://github.com/Slipcast-dev/MindNotes-Releases/releases/latest) — образ `.dmg` для Mac на Apple Silicon с macOS 15 Sequoia или новее. Суммы SHA-256 — в `SHA256SUMS.txt` каждого выпуска.
+<p align="center">
+  <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/v3.2.0/MindNotes-3.2.0.dmg"><!--dl:app--><img src=".github/assets/download-app-ru.svg" alt="Скачать MindNotes для Mac" height="56"></a>
+</p>
 
-**Плагины** выходят здесь же: Web Clipper (выпуски `webclipper-v…`) и «GitHub для MindNotes» (выпуски `github-v…`). MindNotes сама находит и ставит их обновления.
+---
 
-В этом репозитории только выпуски; исходный код закрыт.
+## ⬇️ Скачать
 
-## Возможности
+Кнопки сразу скачивают `.dmg` последней версии — искать в «Releases» не нужно.
+
+<table>
+  <tr>
+    <th align="center">🖥 Приложение</th>
+    <th align="center" colspan="2">🧩 Плагины <sub>(нужна установленная MindNotes)</sub></th>
+  </tr>
+  <tr>
+    <td align="center" width="33%" valign="top">
+      <img src=".github/assets/icon-app.png" width="72" alt=""><br>
+      <b>MindNotes</b><br>
+      <sub>Само приложение — начните с него</sub><br><br>
+      <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fapp-version.json" alt="Версия">
+      <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=%D1%81%D0%BA%D0%B0%D1%87%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fapp-downloads.json" alt="Скачивания"><br><br>
+      <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/v3.2.0/MindNotes-3.2.0.dmg"><!--dl:app--><img src=".github/assets/download-app-ru.svg" alt="Скачать MindNotes" height="48"></a>
+    </td>
+    <td align="center" width="33%" valign="top">
+      <img src=".github/assets/icon-webclipper.svg" width="72" alt=""><br>
+      <b>Web Clipper</b><br>
+      <sub>Сохранение страниц из Chrome и Safari</sub><br><br>
+      <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fwebclipper-version.json" alt="Версия">
+      <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=%D1%81%D0%BA%D0%B0%D1%87%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fwebclipper-downloads.json" alt="Скачивания"><br><br>
+      <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/webclipper-v3.2.0/MindNotes-Web-Clipper-3.2.0.dmg"><!--dl:webclipper--><img src=".github/assets/download-webclipper-ru.svg" alt="Скачать Web Clipper" height="48"></a>
+    </td>
+    <td align="center" width="33%" valign="top">
+      <img src=".github/assets/icon-github.png" width="72" alt=""><br>
+      <b>GitHub для MindNotes</b><br>
+      <sub>Синхронизация раздела с репозиторием</sub><br><br>
+      <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fgithub-version.json" alt="Версия">
+      <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=%D1%81%D0%BA%D0%B0%D1%87%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fgithub-downloads.json" alt="Скачивания"><br><br>
+      <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/github-v3.2.0/MindNotes-GitHub-3.2.0.dmg"><!--dl:github--><img src=".github/assets/download-github-ru.svg" alt="Скачать GitHub для MindNotes" height="48"></a>
+    </td>
+  </tr>
+</table>
+
+**Системы:** Mac на Apple Silicon с macOS 15 Sequoia или новее. Плагинам нужна MindNotes 3.0.0 или новее.
+**Обновления:** после установки MindNotes сама находит и ставит новые версии приложения и плагинов.
+Прошлые версии и описания изменений — на странице [Releases](https://github.com/Slipcast-dev/MindNotes/releases)
+(приложение — `v…`, Web Clipper — `webclipper-v…`, GitHub — `github-v…`).
+
+---
+
+## 🖥 MindNotes — приложение
 
 - Страницы и подстраницы, блочный редактор, корзина, история версий с восстановлением
 - Главная с «Быстрым доступом»: закреплённые и часто открываемые страницы, папки и базы, выбор карточки правым щелчком
@@ -31,10 +86,46 @@
 - Пароль на страницу, запись, базу или папку (пароль, Touch ID или пароль Mac)
 - Вход по паролю или Touch ID при запуске
 - Обновления автоматически или вручную; расширения для своих тем и иконок приложения; настройки едут вместе с пространством на другие свои Mac
-- Плагины с разрешениями, выпускаются отдельно; Web Clipper для Chrome и Safari и «GitHub для MindNotes»
+- Плагины с разрешениями, выпускаются отдельно (см. ниже)
 - Необязательный ИИ (выключен по умолчанию): «Спросить ИИ» над выделением, чат с агентом, который предлагает изменения до их применения, ответы по вашим данным — страницам, базам, комментариям и Календарю, с поиском по смыслу на этом Mac, отчёты за любой период («за час», «до обеда», «за неделю») по сделанному, созданному и изменённому, отбор страниц по тегам и датам, ИИ-свойства баз; Claude, OpenAI, OpenRouter, Gemini, DeepSeek, Mistral, xAI, Groq или локальная модель через Ollama и LM Studio
 
-
 Интерфейс — на русском и английском.
+
+**Установка:** откройте `MindNotes-<версия>.dmg` и перетащите MindNotes в «Программы».
+
+---
+
+## 🧩 Плагины
+
+Плагины скачиваются отдельно и добавляют MindNotes новые возможности. При установке каждый запрашивает разрешения,
+а дальше MindNotes сама его обновляет.
+
+### <img src=".github/assets/icon-webclipper.svg" width="28" align="top" alt=""> Web Clipper
+
+Сохраняет из Chrome и Safari в новую страницу MindNotes: **статью** без меню и рекламы, **выделение**,
+карточку-**закладку** или **скриншот** вкладки. Работает и через правый щелчок; `⌥⇧S` сохраняет статью сразу.
+
+Откройте **MindNotes Web Clipper.app** из `.dmg`: он добавит плагин в MindNotes и поставит расширение в браузеры,
+которые найдёт на этом Mac. Safari 18+, Chrome и браузеры на его основе (Arc, Brave, Edge, Vivaldi, Opera, Яндекс Браузер).
+
+### <img src=".github/assets/icon-github.png" width="28" align="top" alt=""> GitHub для MindNotes
+
+Синхронизирует раздел MindNotes (страницу с подстраницами или всё пространство) с папкой в вашем репозитории GitHub:
+страницы уходят на GitHub в Markdown **одним коммитом** за синхронизацию, а правки текста с GitHub возвращаются в текстовые блоки.
+Картинки, таблицы и другие блоки с GitHub не меняются; закрытые паролем страницы никогда не отправляются.
+
+Откройте установщик из `.dmg`: он добавит плагин в MindNotes, а та покажет разрешения для подтверждения.
+
+---
+
+## 🔒 Проверка загрузки
+
+В каждом выпуске есть `SHA256SUMS.txt`. В Терминале, в папке со скачанным файлом:
+
+```bash
+shasum -a 256 -c SHA256SUMS.txt --ignore-missing
+```
+
+В этом репозитории только выпуски; исходный код закрыт.
 
 © 2026 Slipcast-dev. Все права защищены, см. [LICENSE](LICENSE).
