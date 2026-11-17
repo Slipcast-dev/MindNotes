@@ -22,13 +22,13 @@
     "bundleID": "local.personal.MindNotes",
     "pluginTypeIdentifier": "local.personal.mindnotes.plugin",
     "pluginClientsDefaultsKey": "plugins.clients",
-    "repository": "Slipcast-dev/MindNotes-Releases"
+    "repository": "Slipcast-dev/MindNotes"
   },
   "plugins": {
     "mindnotes.webclipper": {
       "installerBundleID": "local.personal.MindNotes.WebClipper",
       "updates": "webclipper-v",
-      "repository": "Slipcast-dev/MindNotes-Releases"
+      "repository": "Slipcast-dev/MindNotes"
     }
   }
 }
