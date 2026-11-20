@@ -55,7 +55,7 @@
       <sub>Синхронизация раздела с репозиторием</sub><br><br>
       <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fgithub-version.json" alt="Версия">
       <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=%D1%81%D0%BA%D0%B0%D1%87%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fgithub-downloads.json" alt="Скачивания"><br><br>
-      <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/github-v3.3.1/MindNotes-GitHub-3.3.1.dmg"><!--dl:github--><img src=".github/assets/download-github-ru.svg" alt="Скачать GitHub для MindNotes" height="48"></a>
+      <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/github-v3.3.2/MindNotes-GitHub-3.3.2.dmg"><!--dl:github--><img src=".github/assets/download-github-ru.svg" alt="Скачать GitHub для MindNotes" height="48"></a>
     </td>
   </tr>
 </table>

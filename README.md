@@ -55,7 +55,7 @@ One click downloads the latest `.dmg`; the buttons always point to the newest ve
       <sub>Sync a section with a GitHub repo</sub><br><br>
       <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=version&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fgithub-version.json" alt="Version">
       <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=downloads&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fgithub-downloads.json" alt="Downloads"><br><br>
-      <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/github-v3.3.1/MindNotes-GitHub-3.3.1.dmg"><!--dl:github--><img src=".github/assets/download-github.svg" alt="Download GitHub for MindNotes" height="48"></a>
+      <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/github-v3.3.2/MindNotes-GitHub-3.3.2.dmg"><!--dl:github--><img src=".github/assets/download-github.svg" alt="Download GitHub for MindNotes" height="48"></a>
     </td>
   </tr>
 </table>
