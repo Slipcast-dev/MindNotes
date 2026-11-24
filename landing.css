@@ -153,17 +153,18 @@ h1 { font-size:clamp(3.1rem,6.3vw,6rem); line-height:.99; letter-spacing:-.076em
 
 .workspace {
   display:grid;
-  grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);
+  grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);
+  grid-template-areas:"art copy";
   align-items:center;
   gap:clamp(24px,5vw,76px);
   padding:clamp(30px,5vw,64px) 0;
-  border-top:1px solid var(--line);
 }
 .workspace h2 { margin:0; max-width:20ch; font-size:clamp(1.7rem,3.3vw,2.8rem); line-height:1.1; letter-spacing:-.045em }
+.workspace-copy { grid-area:copy; min-width:0 }
 .workspace-copy p { max-width:44ch; margin:14px 0 0; color:var(--muted); line-height:1.55 }
-.workspace-art { min-width:0; margin:0 }
+.workspace-art { grid-area:art; min-width:0; margin:0 }
 .workspace-art img { display:block; width:100%; height:auto }
 @media (max-width:720px) {
-  .workspace { grid-template-columns:1fr }
+  .workspace { grid-template-columns:1fr; grid-template-areas:"copy" "art" }
   .workspace-art { width:min(100%,560px); margin-inline:auto }
 }
