@@ -1,23 +1,33 @@
-const diary = document.querySelector('[data-diary]');
-const replay = document.querySelector('.diary-replay');
+const illustration = document.querySelector('[data-ink-art]');
+const replay = document.querySelector('.ink-replay');
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+let observer;
 
-// Ожидаем появления блока на экране, чтобы посетитель увидел раскрытие.
-if (!reducedMotion.matches && 'IntersectionObserver' in window) {
-  const observer = new IntersectionObserver(([entry]) => {
-    if (!entry.isIntersecting) return;
-    observer.disconnect();
-    diary.classList.add('is-playing');
-  }, { threshold: 0.45 });
+function playIllustration() {
+  observer?.disconnect();
+  if (reducedMotion.matches) return;
 
-  observer.observe(diary);
+  // Сброс позволяет заново запустить штрихи даже посреди предыдущего повтора.
+  illustration.classList.remove('is-playing');
+  void illustration.offsetWidth;
+  illustration.classList.add('is-playing');
 }
 
-// Два кадра позволяют браузеру применить состояние без анимации перед повтором.
-replay.hidden = false;
-replay.addEventListener('click', () => {
-  diary.classList.remove('is-playing');
-  requestAnimationFrame(() => {
-    requestAnimationFrame(() => diary.classList.add('is-playing'));
-  });
+illustration.addEventListener('animationend', (event) => {
+  if (event.animationName === 'ink-notes') {
+    illustration.classList.remove('is-playing');
+  }
 });
+
+replay.hidden = false;
+replay.addEventListener('click', playIllustration);
+
+if (!reducedMotion.matches && 'IntersectionObserver' in window) {
+  observer = new IntersectionObserver(([entry]) => {
+    if (entry.isIntersecting) playIllustration();
+  }, { threshold: 0.45 });
+  observer.observe(illustration);
+  reducedMotion.addEventListener('change', () => {
+    if (reducedMotion.matches) illustration.classList.remove('is-playing');
+  });
+}

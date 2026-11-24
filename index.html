@@ -12,7 +12,6 @@
 <header class="top wrap">
   <a href="#top" class="brand"><img src="assets/icon.png" alt="">MindNotes</a>
   <nav aria-label="Main navigation">
-    <a href="#features">Features</a>
     <a href="#ipad">For iPad</a>
     <a href="privacy.html">Privacy</a>
     <a href="https://github.com/Slipcast-dev/MindNotes">GitHub ↗</a>
@@ -30,30 +29,21 @@
         <a href="#ipad">Install on iPad ↗</a>
       </div>
     </div>
-    <img class="art" src="assets/notebook.webp" alt="An open notebook linked to slips of paper with ideas, a shopping list, and a work plan." width="860" height="495">
-  </section>
-
-  <section class="diary-section" id="features" aria-labelledby="features-title">
-    <div class="diary-heading">
-      <h2 id="features-title">A page from the journal</h2>
-      <button type="button" class="diary-replay" hidden>↻ Replay</button>
-    </div>
-    <figure class="diary-scene">
-      <div class="diary" data-diary>
-        <div class="diary-page diary-page--left" aria-hidden="true">
-          <span class="diary-cover-title">MindNotes</span>
-        </div>
-        <div class="diary-page diary-page--right">
-          <p class="diary-label">Today’s plan</p>
-          <p class="diary-entry diary-entry--first">Gather ideas.</p>
-          <p class="diary-entry diary-entry--second">Draft a plan.</p>
-          <p class="diary-entry diary-entry--task"><span class="diary-check" aria-hidden="true"></span>Start the project.</p>
-          <span class="diary-pen" aria-hidden="true"></span>
-        </div>
-        <div class="diary-cover" aria-hidden="true"><span>Journal</span></div>
+    <figure class="ink-figure">
+      <div class="ink-art" data-ink-art>
+        <img class="art" src="assets/notebook.webp" alt="An open notebook linked to slips of paper with ideas, a shopping list, and a work plan." width="860" height="495">
+        <span class="ink-cover" aria-hidden="true"></span>
+        <span class="ink-layer ink-book" aria-hidden="true"></span>
+        <span class="ink-layer ink-writing ink-writing--first" aria-hidden="true"></span>
+        <span class="ink-layer ink-writing ink-writing--second" aria-hidden="true"></span>
+        <span class="ink-layer ink-writing ink-writing--third" aria-hidden="true"></span>
+        <span class="ink-layer ink-notes" aria-hidden="true"></span>
+        <span class="ink-pen" aria-hidden="true"></span>
       </div>
+      <button type="button" class="ink-replay" hidden>↻ Replay animation</button>
     </figure>
   </section>
+
 
   <section class="install" id="download" aria-labelledby="install-title">
     <h2 id="install-title">Install MindNotes</h2>

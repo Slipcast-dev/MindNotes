@@ -12,7 +12,6 @@
 <header class="top wrap">
   <a href="#top" class="brand"><img src="assets/icon.png" alt="">MindNotes</a>
   <nav aria-label="Основная навигация">
-    <a href="#features">Возможности</a>
     <a href="#ipad">Для iPad</a>
     <a href="privacy.ru.html">Конфиденциальность</a>
     <a href="https://github.com/Slipcast-dev/MindNotes">GitHub ↗</a>
@@ -30,30 +29,21 @@
         <a href="#ipad">Установить на iPad ↗</a>
       </div>
     </div>
-    <img class="art" src="assets/notebook.webp" alt="Открытый блокнот, к которому ведут записки с идеями, покупками и планом работ." width="860" height="495">
-  </section>
-
-  <section class="diary-section" id="features" aria-labelledby="features-title">
-    <div class="diary-heading">
-      <h2 id="features-title">Запись в ежедневнике</h2>
-      <button type="button" class="diary-replay" hidden>↻ Повторить</button>
-    </div>
-    <figure class="diary-scene">
-      <div class="diary" data-diary>
-        <div class="diary-page diary-page--left" aria-hidden="true">
-          <span class="diary-cover-title">MindNotes</span>
-        </div>
-        <div class="diary-page diary-page--right">
-          <p class="diary-label">План на сегодня</p>
-          <p class="diary-entry diary-entry--first">Собрать идеи.</p>
-          <p class="diary-entry diary-entry--second">Набросать план.</p>
-          <p class="diary-entry diary-entry--task"><span class="diary-check" aria-hidden="true"></span>Начать проект.</p>
-          <span class="diary-pen" aria-hidden="true"></span>
-        </div>
-        <div class="diary-cover" aria-hidden="true"><span>Ежедневник</span></div>
+    <figure class="ink-figure">
+      <div class="ink-art" data-ink-art>
+        <img class="art" src="assets/notebook.webp" alt="Открытый блокнот, к которому ведут записки с идеями, покупками и планом работ." width="860" height="495">
+        <span class="ink-cover" aria-hidden="true"></span>
+        <span class="ink-layer ink-book" aria-hidden="true"></span>
+        <span class="ink-layer ink-writing ink-writing--first" aria-hidden="true"></span>
+        <span class="ink-layer ink-writing ink-writing--second" aria-hidden="true"></span>
+        <span class="ink-layer ink-writing ink-writing--third" aria-hidden="true"></span>
+        <span class="ink-layer ink-notes" aria-hidden="true"></span>
+        <span class="ink-pen" aria-hidden="true"></span>
       </div>
+      <button type="button" class="ink-replay" hidden>↻ Повторить анимацию</button>
     </figure>
   </section>
+
 
   <section class="install" id="download" aria-labelledby="install-title">
     <h2 id="install-title">Установите MindNotes</h2>

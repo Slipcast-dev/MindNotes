@@ -35,7 +35,7 @@ h2 { font-size:clamp(1.9rem,3.6vw,3.1rem); letter-spacing:-.055em; line-height:1
 @media (max-width: 640px) {
   .hero,.install-grid { grid-template-columns:1fr }
   .hero { gap:22px }
-  .art { max-width:470px; margin:auto }
+  .ink-figure { width:min(100%,470px); margin-inline:auto }
   .top nav a:last-child { display:none }
 }
 @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto } }
@@ -44,45 +44,65 @@ h2 { font-size:clamp(1.9rem,3.6vw,3.1rem); letter-spacing:-.055em; line-height:1
 .connections summary { cursor:pointer; font-weight:650 }
 .connections p { margin-top:8px; max-width:72ch }
 
-.diary-section { padding:32px 0 52px }
-.diary-heading { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px 24px; margin-bottom:20px }
-.diary-replay { min-height:44px; padding:8px 14px; border:1px solid var(--line); border-radius:7px; background:white; color:var(--ink); cursor:pointer }
-.diary-replay:hover { border-color:var(--ink) }
-.diary-scene { display:grid; place-items:center; margin:0; padding:clamp(20px,5vw,60px) clamp(12px,4vw,40px); overflow:hidden; border:1px solid var(--line); border-radius:10px; background:#f5f5f5 }
-.diary { position:relative; display:grid; grid-template-columns:3fr 5fr; isolation:isolate; width:min(100%,720px); perspective:1200px; transform:rotate(-2deg) }
-.diary-page { min-height:clamp(190px,32vw,325px); border:1px solid #aaa; box-shadow:0 4px 0 #d8d8d8,0 6px 0 #aaa,0 13px 20px #0002 }
-.diary-page--left { display:grid; place-items:center; text-align:center; border-radius:10px 0 0 10px; color:#666; background:linear-gradient(90deg,#fafafa 93%,#ddd) }
-.diary-cover-title { font:italic clamp(.78rem,2vw,1.5rem) Georgia,serif; padding:6px }
-.diary-page--right { position:relative; border-radius:0 10px 10px 0; padding:clamp(12px,3vw,30px) clamp(10px,4vw,38px); background:linear-gradient(90deg,#e0e0e0,white 6%) }
-.diary-label { font-size:clamp(.65rem,1.3vw,.88rem); letter-spacing:.13em; text-transform:uppercase; color:#555; margin-bottom:10px }
-.diary-entry { width:fit-content; max-width:100%; margin-bottom:9px; border-bottom:1px solid #ddd; font:italic clamp(.85rem,2.3vw,1.7rem)/1.45 Georgia,serif }
-.diary-entry--task { display:flex; align-items:baseline; gap:7px }
-.diary-check { position:relative; align-self:center; flex:0 0 .75em; height:.75em; border:1px solid #666; border-radius:2px }
-.diary-check::after { content:""; position:absolute; width:.45em; height:.25em; top:.04em; left:.11em; border:solid #111; border-width:0 0 2px 2px; transform:rotate(-46deg) }
-.diary-cover { display:none; position:absolute; inset:0 0 0 37.5%; place-items:center; border:1px solid #262626; border-radius:0 10px 10px 0; color:white; background:#1b1b1b; font:italic clamp(.9rem,2.7vw,1.7rem) Georgia,serif; transform-origin:left center; z-index:2 }
-.diary-cover span { border:1px solid #aaa; padding:8px 12px }
-.diary-pen { position:absolute; left:0; top:0; width:clamp(48px,11vw,110px); height:8px; background:#161616; border-radius:0 5px 5px 0; transform-origin:left center; opacity:0; pointer-events:none; z-index:1 }
-.diary-pen::before { content:""; position:absolute; right:100%; border:4px solid transparent; border-right:8px solid #555 }
-.diary.is-playing .diary-cover { display:grid; animation:diary-open 1.45s ease-in-out both }
-.diary.is-playing .diary-page--left { animation:diary-left 1.05s both }
-.diary.is-playing .diary-entry--first { animation:diary-write 1.25s steps(24,end) 1.6s both }
-.diary.is-playing .diary-entry--second { animation:diary-write 1.3s steps(24,end) 3.05s both }
-.diary.is-playing .diary-entry--task { animation:diary-write 1.2s steps(24,end) 4.6s both }
-.diary.is-playing .diary-pen { animation:diary-pen 4.5s linear 1.5s both }
-@keyframes diary-open { 0%,12% { transform:rotateY(0) } 76% { opacity:1 } 100% { transform:rotateY(-150deg); opacity:0; visibility:hidden } }
-@keyframes diary-left { 0%,28% { opacity:0 } 100% { opacity:1 } }
-@keyframes diary-write { from { clip-path:inset(0 100% 0 0) } to { clip-path:inset(0) } }
-@keyframes diary-pen {
-  0% { opacity:0; left:9%; top:0; transform:rotate(-58deg) }
-  4% { opacity:1; left:10%; top:calc(clamp(12px,3vw,30px) + 2.9em); transform:rotate(-47deg) }
-  30% { left:73%; top:calc(clamp(12px,3vw,30px) + 2.9em); transform:rotate(-43deg) }
-  34% { left:10%; top:calc(clamp(12px,3vw,30px) + 4.85em); transform:rotate(-51deg) }
-  63% { left:72%; top:calc(clamp(12px,3vw,30px) + 4.85em); transform:rotate(-42deg) }
-  69% { left:10%; top:calc(clamp(12px,3vw,30px) + 6.85em); transform:rotate(-50deg) }
-  95% { opacity:1; left:67%; top:calc(clamp(12px,3vw,30px) + 6.85em); transform:rotate(-44deg) }
-  100% { opacity:0; left:75%; top:calc(clamp(12px,3vw,30px) + 6em); transform:rotate(-56deg) }
+/* Слои показывают один рисунок: контур, строки на развороте и записки. */
+.ink-figure { min-width:0; margin:0; text-align:center }
+.ink-art { position:relative; isolation:isolate; aspect-ratio:860/495; perspective:850px }
+.ink-layer,.ink-cover,.ink-pen { display:none; position:absolute; pointer-events:none }
+.ink-layer { inset:0; background:url("assets/notebook.webp") center/100% 100% no-repeat; mix-blend-mode:multiply }
+.ink-replay { border:0; background:none; color:var(--muted); padding:8px 12px; min-height:44px; font-size:.9rem; cursor:pointer }
+.ink-replay:hover { color:var(--ink); text-decoration:underline }
+.ink-art.is-playing .art { opacity:0 }
+.ink-art.is-playing :is(.ink-layer,.ink-cover,.ink-pen) { display:block }
+.ink-cover {
+  inset:17% 34% 5% 28%;
+  background:#202020;
+  clip-path:polygon(5% 12%,66% 0,98% 75%,88% 81%,38% 98%,24% 100%,0 24%);
+  transform-origin:79% 45%;
+  animation:ink-open 1.55s ease-in-out both;
+  z-index:2;
+}
+.ink-cover::before,.ink-cover::after { content:""; position:absolute; inset:5%; border:1px solid #ddd; border-radius:10% 5% 12% 8%; transform:rotate(-15deg) skewX(8deg) }
+.ink-cover::after { inset:10% 14%; opacity:.6; transform:rotate(-18deg) skewX(6deg) }
+.ink-book {
+  clip-path:polygon(evenodd, 29% 36%,31% 30%,34% 25%,51% 16%,56% 17%,57% 19%,61% 13%,74% 4%,80% 4%,83% 8%,97% 66%,97% 73%,71% 83%,72% 98%,66% 98%,63% 88%,39% 96%,36% 92%,29% 37%, 29% 36%, 68% 48%,84% 42%,86% 53%,72% 60%,70% 57%,68% 48%, 29% 36%);
+  animation:ink-book 1.4s ease-out both;
+}
+.ink-writing {
+  animation:ink-write .55s ease-out both;
+  transform-origin:70% 50%;
+}
+.ink-writing--first { clip-path:polygon(68% 48%,84% 42%,84.5% 45%,68.5% 51%); animation-delay:1.72s }
+.ink-writing--second { clip-path:polygon(68.5% 51%,84.5% 45%,85% 50%,70% 55%); animation-delay:2.32s }
+.ink-writing--third { clip-path:polygon(70% 55%,85% 50%,86% 53%,72% 60%,70% 57%); animation-delay:2.98s }
+.ink-notes {
+  clip-path:polygon(0 0,30% 0,31% 11%,49% 29%,43% 33%,31% 17%,33% 27%,25% 29%,24% 48%,42% 54%,42% 57%,26% 57%,23% 64%,26% 78%,36% 72%,43% 72%,43% 76%,27% 81%,25% 98%,0 98%);
+  animation:ink-notes 1.1s ease-out 3.6s both;
+}
+.ink-pen {
+  left:70%; top:50%; width:12%; height:2%; min-height:4px;
+  background:linear-gradient(#777 0 20%,#151515 23% 70%,#454545 75%);
+  border-radius:0 40% 40% 0; transform-origin:left center;
+  animation:ink-pen 2.1s linear 1.55s both; z-index:3;
+}
+.ink-pen::before { content:""; position:absolute; right:98%; width:17%; height:100%; background:#363636; clip-path:polygon(0 50%,100% 0,100% 100%) }
+@keyframes ink-open {
+  0%,12% { opacity:1; transform:rotateY(0) }
+  100% { opacity:0; transform:rotateY(-158deg) translateX(-13%) }
+}
+@keyframes ink-book { 0%,13% { opacity:0; transform:scaleX(.78) } 100% { opacity:1; transform:scaleX(1) } }
+@keyframes ink-write { from { transform:scaleX(.01); opacity:0 } 20% { opacity:.5 } to { transform:scaleX(1); opacity:1 } }
+@keyframes ink-notes { from { opacity:0; transform:translateX(-2%) } to { opacity:1; transform:translateX(0) } }
+@keyframes ink-pen {
+  0% { opacity:0; left:70%; top:50%; transform:rotate(-51deg) }
+  9% { opacity:1 }
+  29% { left:83%; top:44%; transform:rotate(-40deg) }
+  36% { left:71%; top:55%; transform:rotate(-50deg) }
+  61% { left:84%; top:49%; transform:rotate(-43deg) }
+  67% { left:72%; top:59%; transform:rotate(-50deg) }
+  94% { opacity:1; left:82%; top:54%; transform:rotate(-40deg) }
+  100% { opacity:0; left:85%; top:49%; transform:rotate(-54deg) }
 }
 @media (prefers-reduced-motion:reduce) {
-  .diary.is-playing * { animation:none }
-  .diary.is-playing .diary-cover,.diary-replay { display:none }
+  .ink-replay,.ink-art.is-playing :is(.ink-layer,.ink-cover,.ink-pen) { display:none }
+  .ink-art.is-playing .art { opacity:1 }
 }
