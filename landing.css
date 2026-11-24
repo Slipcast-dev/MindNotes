@@ -168,3 +168,51 @@ h1 { font-size:clamp(3.1rem,6.3vw,6rem); line-height:.99; letter-spacing:-.076em
   .workspace { grid-template-columns:1fr; grid-template-areas:"copy" "art" }
   .workspace-art { width:min(100%,560px); margin-inline:auto }
 }
+
+/* Пунктир связывает соседние листки, не разделяя страницу на экраны. */
+.feature-trail {
+  --paper-gap:clamp(12px,3vw,38px);
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:var(--paper-gap);
+  margin:0;
+  padding:12px 2px 18px;
+  list-style:none;
+}
+.feature-slip {
+  position:relative;
+  min-width:0;
+  padding:14px clamp(9px,1.7vw,20px);
+  border:1px solid var(--line);
+  border-radius:2px 12px 2px 2px;
+  background:var(--paper);
+  box-shadow:2px 3px 0 #efefef;
+}
+.feature-slip:nth-child(even) { transform:translateY(6px) }
+.feature-slip:not(:last-child)::before {
+  position:absolute;
+  top:50%;
+  left:100%;
+  width:var(--paper-gap);
+  border-top:2px dotted #a0a0a0;
+  content:"";
+}
+.feature-slip::after {
+  position:absolute;
+  top:0;
+  right:0;
+  width:10px;
+  height:10px;
+  border-bottom:1px solid var(--line);
+  border-left:1px solid var(--line);
+  border-radius:0 10px 0 0;
+  background:#f6f6f6;
+  content:"";
+}
+.feature-slip h2 { margin:0; font-size:.95rem; line-height:1.25; letter-spacing:-.02em }
+.feature-slip p { margin:6px 0 0; color:var(--muted); font-size:.84rem; line-height:1.4 }
+
+@media (max-width:720px) {
+  .feature-trail { grid-template-columns:repeat(2,minmax(0,1fr)) }
+  .feature-slip:nth-child(even)::before { content:none }
+}
