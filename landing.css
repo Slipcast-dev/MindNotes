@@ -7,8 +7,10 @@ a { color:inherit; text-underline-offset:.25em }
 button { font:inherit }
 :focus-visible { outline:2px solid var(--ink); outline-offset:5px }
 .wrap { width:min(var(--width),calc(100% - clamp(32px,7vw,112px))); margin-inline:auto }
-.top,.brand,.top nav,.footer { display:flex; align-items:center }
-.top { justify-content:space-between; min-height:82px; gap:24px }
+.brand,.top nav,.footer { display:flex; align-items:center }
+.top { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,292px) minmax(0,1fr); grid-template-areas:"brand actions language"; align-items:center; min-height:82px; gap:16px }
+.top .brand { grid-area:brand; justify-self:start }
+.top nav { grid-area:language; justify-self:end }
 .brand { gap:10px; font-weight:780; font-size:1.55rem; letter-spacing:-.045em; text-decoration:none; white-space:nowrap }
 .brand img { width:43px; height:43px }
 .top nav { gap:clamp(14px,2.4vw,38px); font-size:.95rem; font-weight:560; flex-wrap:wrap }
@@ -38,7 +40,8 @@ h1 { font-size:clamp(3.1rem,6.3vw,6rem); line-height:.99; letter-spacing:-.076em
   display:inline-grid;
   grid-template-columns:repeat(2,minmax(0,1fr));
   width:min(100%,292px);
-  margin-top:clamp(22px,3vw,36px);
+  grid-area:actions;
+  justify-self:center;
   gap:8px;
 }
 .art { display:block; width:100%; height:auto }
@@ -47,9 +50,11 @@ h1 { font-size:clamp(3.1rem,6.3vw,6rem); line-height:.99; letter-spacing:-.076em
 .footer-github { display:inline-flex; align-items:center; gap:6px }
 .footer-github svg { flex:none }
 @media (max-width: 850px) {
-  .top { flex-wrap:wrap; padding-block:14px; gap:10px }
   .top nav { gap:10px 17px }
   h1 { font-size:clamp(3rem,8vw,5.2rem) }
+}
+@media (max-width: 720px) {
+  .top { grid-template-columns:1fr auto; grid-template-areas:"brand language" "actions actions"; padding-block:14px; row-gap:12px }
 }
 @media (max-width: 640px) {
   .hero { grid-template-columns:1fr }
@@ -218,3 +223,7 @@ h1 { font-size:clamp(3.1rem,6.3vw,6rem); line-height:.99; letter-spacing:-.076em
   .feature-trail { grid-template-columns:repeat(2,minmax(0,1fr)) }
   .feature-slip:nth-child(even)::before { content:none }
 }
+
+.author-note { margin:clamp(28px,5vw,64px) auto clamp(46px,7vw,92px); text-align:center }
+.author-note img { display:block; width:min(100%,300px); height:auto; margin-inline:auto }
+.author-note figcaption { max-width:46ch; margin:10px auto 0; color:var(--muted); font-size:clamp(.95rem,1.4vw,1.08rem); line-height:1.55 }
