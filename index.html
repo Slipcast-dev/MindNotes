@@ -13,10 +13,10 @@
   <a href="#top" class="brand"><img src="assets/icon.png" alt="">MindNotes</a>
   <div class="actions">
     <a class="button" href="https://github.com/Slipcast-dev/MindNotes/releases/latest">Download for Mac</a>
-    <a class="button" href="https://github.com/Slipcast-dev/MindNotes-iPad#%EF%B8%8F-install">Install on iPad</a>
+    <a class="button" href="https://github.com/Slipcast-dev/MindNotes-iPad#%EF%B8%8F-install">Download for iPad</a>
   </div>
   <nav aria-label="Main navigation">
-    <a href="index.ru.html" lang="ru" hreflang="ru" aria-label="Русский">RU</a>
+    <a class="button language-button" href="index.ru.html" lang="ru" hreflang="ru" aria-label="Русский">RU</a>
   </nav>
 </header>
 <main class="wrap">
@@ -50,13 +50,20 @@
   </section>
   <section class="workspace" aria-labelledby="workspace-title">
     <div class="workspace-copy">
-      <h2 id="workspace-title">Give your notes a place to grow</h2>
-      <p>Capture ideas in notes, link them to projects, and track tasks in databases. Your data lives in a folder you choose.</p>
+      <h2 id="workspace-title">One thought catches on another</h2>
+      <p>An idea jotted down in a hurry finds its match in an old note. A thread runs between them, and two stray thoughts begin to take the shape of a project.</p>
     </div>
     <figure class="workspace-art">
       <img src="assets/paper-staircase.webp" width="1080" height="720" loading="lazy" decoding="async" alt="Scattered sheets come together into a floating paper staircase.">
     </figure>
   </section>
+  <div class="thought-thread" aria-hidden="true">
+    <svg viewBox="0 0 820 120" preserveAspectRatio="none" focusable="false">
+      <path d="M714 4 C660 13 674 46 607 53 S520 29 520 51 C520 68 574 57 555 41 C525 13 470 83 410 113"/>
+      <path d="M702 13 C645 26 653 63 590 67 S493 55 420 109" class="thread-echo"/>
+      <circle cx="714" cy="4" r="2.4"/>
+    </svg>
+  </div>
   <figure class="author-note">
     <img src="assets/paper-crane.webp" width="680" height="453" loading="lazy" decoding="async" alt="">
     <figcaption>Sometimes your next idea is hiding in a note you wrote a month ago. Link it to what you’re working on today and see where that old thought takes you.</figcaption>

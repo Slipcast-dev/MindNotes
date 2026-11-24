@@ -13,10 +13,10 @@
   <a href="#top" class="brand"><img src="assets/icon.png" alt="">MindNotes</a>
   <div class="actions">
     <a class="button" href="https://github.com/Slipcast-dev/MindNotes/releases/latest">Скачать для Mac</a>
-    <a class="button" href="https://github.com/Slipcast-dev/MindNotes-iPad/blob/main/README.ru.md">Установить на iPad</a>
+    <a class="button" href="https://github.com/Slipcast-dev/MindNotes-iPad/blob/main/README.ru.md">Скачать для iPad</a>
   </div>
   <nav aria-label="Основная навигация">
-    <a href="index.html" lang="en" hreflang="en" aria-label="English">EN</a>
+    <a class="button language-button" href="index.html" lang="en" hreflang="en" aria-label="English">EN</a>
   </nav>
 </header>
 <main class="wrap">
@@ -50,13 +50,20 @@
   </section>
   <section class="workspace" aria-labelledby="workspace-title">
     <div class="workspace-copy">
-      <h2 id="workspace-title">Заметки, которые складываются в систему</h2>
-      <p>Сохраняй идеи в заметках, связывай их с проектами и веди задачи в базах. Данные хранятся в папке, которую ты выбираешь.</p>
+      <h2 id="workspace-title">Одна мысль цепляется за другую</h2>
+      <p>Идея, записанная на бегу, находит пару в старой заметке. Между ними протягивается тонкая нить, и вот у разрозненных мыслей уже есть общий замысел.</p>
     </div>
     <figure class="workspace-art">
       <img src="assets/paper-staircase.webp" width="1080" height="720" loading="lazy" decoding="async" alt="Разрозненные листы складываются в парящую лестницу из бумаги.">
     </figure>
   </section>
+  <div class="thought-thread" aria-hidden="true">
+    <svg viewBox="0 0 820 120" preserveAspectRatio="none" focusable="false">
+      <path d="M714 4 C660 13 674 46 607 53 S520 29 520 51 C520 68 574 57 555 41 C525 13 470 83 410 113"/>
+      <path d="M702 13 C645 26 653 63 590 67 S493 55 420 109" class="thread-echo"/>
+      <circle cx="714" cy="4" r="2.4"/>
+    </svg>
+  </div>
   <figure class="author-note">
     <img src="assets/paper-crane.webp" width="680" height="453" loading="lazy" decoding="async" alt="">
     <figcaption>Иногда следующая идея прячется в заметке, которую ты записал месяц назад. Свяжи её с тем, над чем работаешь сегодня, и у старой мысли появится новая жизнь.</figcaption>
