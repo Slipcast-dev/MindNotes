@@ -2,17 +2,17 @@
 """Keeps README download links and download/version badges current.
 
 - In README.md and README.ru.md, rewrites every `href="..."><!--dl:<product>-->` to the
-  latest .dmg of that product (direct download, no trip through the Releases page).
+  latest installer (.dmg or .ipa) of that product (direct download, no trip through the Releases page).
 - Writes shields.io endpoint JSON files (<product>-version.json, <product>-downloads.json,
   total-downloads.json) into the directory given as the first argument.
 
-Products are told apart by tag prefix: app `v…`, Web Clipper `webclipper-v…`, GitHub `github-v…`.
-Downloads count .dmg files only, summed over all releases of the product.
+Products are told apart by tag prefix: app `v…`, iPad `ipad-v…`, Web Clipper `webclipper-v…`, GitHub `github-v…`.
+Downloads count installer files only (.dmg, and .ipa for iPad), summed over all releases of the product.
 """
 import json, os, pathlib, re, sys, urllib.request
 
 REPO = os.environ.get("GITHUB_REPOSITORY", "Slipcast-dev/MindNotes")
-PRODUCTS = {"app": "v", "webclipper": "webclipper-v", "github": "github-v"}
+PRODUCTS = {"app": "v", "ipad": "ipad-v", "webclipper": "webclipper-v", "github": "github-v"}
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 READMES = [ROOT / "README.md", ROOT / "README.ru.md"]
 
@@ -54,7 +54,7 @@ def main():
         product = product_of(rel["tag_name"])
         if not product or rel["draft"]:
             continue
-        dmgs = [a for a in rel["assets"] if a["name"].endswith(".dmg")]
+        dmgs = [a for a in rel["assets"] if a["name"].endswith((".dmg", ".ipa"))]
         stats[product]["downloads"] += sum(a["download_count"] for a in dmgs)
         if rel["prerelease"] or not dmgs:
             continue

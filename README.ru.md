@@ -8,6 +8,7 @@
   <a href="https://github.com/Slipcast-dev/MindNotes/releases/latest"><img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=MindNotes&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fapp-version.json" alt="Последняя версия"></a>
   <img src="https://img.shields.io/badge/macOS-15%2B-2A1630?style=flat-square&logo=apple&logoColor=white&labelColor=1B1220" alt="macOS 15+">
   <img src="https://img.shields.io/badge/Apple%20Silicon-native-2A1630?style=flat-square&labelColor=1B1220" alt="Apple Silicon">
+  <img src="https://img.shields.io/badge/iPadOS-18%2B-2A1630?style=flat-square&logo=apple&logoColor=white&labelColor=1B1220" alt="iPadOS 18+">
 </p>
 
 <p align="center"><a href="README.md">English</a> · <b>Русский</b></p>
@@ -19,6 +20,8 @@
 
 <p align="center">
   <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/v3.4.0/MindNotes-3.4.0.dmg"><!--dl:app--><img src=".github/assets/download-app-ru.svg" alt="Скачать MindNotes для Mac" height="56"></a>
+  &nbsp;
+  <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/ipad-v3.4.0/MindNotes-iPad-3.4.0.ipa"><!--dl:ipad--><img src=".github/assets/download-ipad-ru.svg" alt="Скачать MindNotes для iPad" height="56"></a>
 </p>
 
 ---
@@ -30,10 +33,11 @@
 <table>
   <tr>
     <th align="center">🖥 Приложение</th>
+    <th align="center">📱 iPad</th>
     <th align="center" colspan="2">🧩 Плагины <sub>(нужна установленная MindNotes)</sub></th>
   </tr>
   <tr>
-    <td align="center" width="33%" valign="top">
+    <td align="center" width="25%" valign="top">
       <img src=".github/assets/icon-app.png" width="72" alt=""><br>
       <b>MindNotes</b><br>
       <sub>Само приложение — начните с него</sub><br><br>
@@ -41,7 +45,15 @@
       <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=%D1%81%D0%BA%D0%B0%D1%87%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fapp-downloads.json" alt="Скачивания"><br><br>
       <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/v3.4.0/MindNotes-3.4.0.dmg"><!--dl:app--><img src=".github/assets/download-app-ru.svg" alt="Скачать MindNotes" height="48"></a>
     </td>
-    <td align="center" width="33%" valign="top">
+    <td align="center" width="25%" valign="top">
+      <img src=".github/assets/icon-app.png" width="72" alt=""><br>
+      <b>MindNotes для iPad</b><br>
+      <sub>Apple Pencil, вместе с Mac</sub><br><br>
+      <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fipad-version.json" alt="Version">
+      <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=%D1%81%D0%BA%D0%B0%D1%87%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fipad-downloads.json" alt="Downloads"><br><br>
+      <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/ipad-v3.4.0/MindNotes-iPad-3.4.0.ipa"><!--dl:ipad--><img src=".github/assets/download-ipad-ru.svg" alt="Скачать MindNotes для iPad" height="48"></a>
+    </td>
+    <td align="center" width="25%" valign="top">
       <img src=".github/assets/icon-webclipper.svg" width="72" alt=""><br>
       <b>Web Clipper</b><br>
       <sub>Сохранение страниц из Chrome и Safari</sub><br><br>
@@ -49,7 +61,7 @@
       <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=%D1%81%D0%BA%D0%B0%D1%87%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fwebclipper-downloads.json" alt="Скачивания"><br><br>
       <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/webclipper-v3.4.0/MindNotes-Web-Clipper-3.4.0.dmg"><!--dl:webclipper--><img src=".github/assets/download-webclipper-ru.svg" alt="Скачать Web Clipper" height="48"></a>
     </td>
-    <td align="center" width="33%" valign="top">
+    <td align="center" width="25%" valign="top">
       <img src=".github/assets/icon-github.png" width="72" alt=""><br>
       <b>GitHub для MindNotes</b><br>
       <sub>Синхронизация раздела с репозиторием</sub><br><br>
@@ -60,10 +72,10 @@
   </tr>
 </table>
 
-**Системы:** Mac на Apple Silicon с macOS 15 Sequoia или новее. Плагинам нужна MindNotes 3.0.0 или новее.
+**Системы:** Mac на Apple Silicon с macOS 15 Sequoia или новее; iPad — iPadOS 18 или новее. Плагинам нужна MindNotes 3.0.0 или новее.
 **Обновления:** после установки MindNotes сама находит и ставит новые версии приложения и плагинов.
 Прошлые версии и описания изменений — на странице [Releases](https://github.com/Slipcast-dev/MindNotes/releases)
-(приложение — `v…`, Web Clipper — `webclipper-v…`, GitHub — `github-v…`).
+(приложение — `v…`, iPad — `ipad-v…`, Web Clipper — `webclipper-v…`, GitHub — `github-v…`).
 
 ---
 
@@ -92,6 +104,18 @@
 Интерфейс — на русском и английском.
 
 **Установка:** откройте `MindNotes-<версия>.dmg` и перетащите MindNotes в «Программы».
+
+---
+
+## 📱 MindNotes для iPad
+
+Та же база знаний на iPad, с **Apple Pencil**: рукописный ввод Scribble в текст и блоки «Рисунок» с распознанным
+рукописным текстом. Открывает ту же папку пространства, что Mac (держите её в iCloud Drive), поэтому заметки везде одинаковые.
+Блочный редактор, базы данных, шаблоны, календарь, Notes AI, темы и виджеты — как на Mac.
+
+**Установка:** MindNotes для iPad нет в App Store. Скачайте `MindNotes-iPad-<версия>.ipa` и установите его со своим
+Apple ID через [Sideloadly](https://sideloadly.io) или [AltStore](https://altstore.io) или соберите из исходников.
+Пошаговая инструкция и исходный код: **[Slipcast-dev/MindNotes-iPad](https://github.com/Slipcast-dev/MindNotes-iPad)**.
 
 ---
 

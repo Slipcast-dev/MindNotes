@@ -8,6 +8,7 @@
   <a href="https://github.com/Slipcast-dev/MindNotes/releases/latest"><img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=MindNotes&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fapp-version.json" alt="Latest version"></a>
   <img src="https://img.shields.io/badge/macOS-15%2B-2A1630?style=flat-square&logo=apple&logoColor=white&labelColor=1B1220" alt="macOS 15+">
   <img src="https://img.shields.io/badge/Apple%20silicon-native-2A1630?style=flat-square&labelColor=1B1220" alt="Apple silicon">
+  <img src="https://img.shields.io/badge/iPadOS-18%2B-2A1630?style=flat-square&logo=apple&logoColor=white&labelColor=1B1220" alt="iPadOS 18+">
 </p>
 
 <p align="center"><b>English</b> · <a href="README.ru.md">Русский</a></p>
@@ -19,6 +20,8 @@
 
 <p align="center">
   <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/v3.4.0/MindNotes-3.4.0.dmg"><!--dl:app--><img src=".github/assets/download-app.svg" alt="Download MindNotes for Mac" height="56"></a>
+  &nbsp;
+  <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/ipad-v3.4.0/MindNotes-iPad-3.4.0.ipa"><!--dl:ipad--><img src=".github/assets/download-ipad.svg" alt="Download MindNotes for iPad" height="56"></a>
 </p>
 
 ---
@@ -30,10 +33,11 @@ One click downloads the latest `.dmg`; the buttons always point to the newest ve
 <table>
   <tr>
     <th align="center">🖥 Application</th>
+    <th align="center">📱 iPad</th>
     <th align="center" colspan="2">🧩 Plugins <sub>(need the MindNotes app)</sub></th>
   </tr>
   <tr>
-    <td align="center" width="33%" valign="top">
+    <td align="center" width="25%" valign="top">
       <img src=".github/assets/icon-app.png" width="72" alt=""><br>
       <b>MindNotes</b><br>
       <sub>The app itself — start here</sub><br><br>
@@ -41,7 +45,15 @@ One click downloads the latest `.dmg`; the buttons always point to the newest ve
       <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=downloads&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fapp-downloads.json" alt="Downloads"><br><br>
       <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/v3.4.0/MindNotes-3.4.0.dmg"><!--dl:app--><img src=".github/assets/download-app.svg" alt="Download MindNotes" height="48"></a>
     </td>
-    <td align="center" width="33%" valign="top">
+    <td align="center" width="25%" valign="top">
+      <img src=".github/assets/icon-app.png" width="72" alt=""><br>
+      <b>MindNotes for iPad</b><br>
+      <sub>Apple Pencil, syncs with the Mac</sub><br><br>
+      <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=version&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fipad-version.json" alt="Version">
+      <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=downloads&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fipad-downloads.json" alt="Downloads"><br><br>
+      <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/ipad-v3.4.0/MindNotes-iPad-3.4.0.ipa"><!--dl:ipad--><img src=".github/assets/download-ipad.svg" alt="Download MindNotes for iPad" height="48"></a>
+    </td>
+    <td align="center" width="25%" valign="top">
       <img src=".github/assets/icon-webclipper.svg" width="72" alt=""><br>
       <b>Web Clipper</b><br>
       <sub>Save pages from Chrome and Safari</sub><br><br>
@@ -49,7 +61,7 @@ One click downloads the latest `.dmg`; the buttons always point to the newest ve
       <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=downloads&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fwebclipper-downloads.json" alt="Downloads"><br><br>
       <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/webclipper-v3.4.0/MindNotes-Web-Clipper-3.4.0.dmg"><!--dl:webclipper--><img src=".github/assets/download-webclipper.svg" alt="Download Web Clipper" height="48"></a>
     </td>
-    <td align="center" width="33%" valign="top">
+    <td align="center" width="25%" valign="top">
       <img src=".github/assets/icon-github.png" width="72" alt=""><br>
       <b>GitHub for MindNotes</b><br>
       <sub>Sync a section with a GitHub repo</sub><br><br>
@@ -60,10 +72,10 @@ One click downloads the latest `.dmg`; the buttons always point to the newest ve
   </tr>
 </table>
 
-**Requirements:** a Mac with Apple silicon and macOS 15 Sequoia or later. Plugins need MindNotes 3.0.0 or later.
+**Requirements:** a Mac with Apple silicon and macOS 15 Sequoia or later; iPad — iPadOS 18 or later. Plugins need MindNotes 3.0.0 or later.
 **Updates:** once installed, MindNotes finds and installs new versions of the app and its plugins by itself.
 Older versions and release notes are on the [Releases](https://github.com/Slipcast-dev/MindNotes/releases) page
-(app — `v…`, Web Clipper — `webclipper-v…`, GitHub — `github-v…`).
+(app — `v…`, iPad — `ipad-v…`, Web Clipper — `webclipper-v…`, GitHub — `github-v…`).
 
 ---
 
@@ -92,6 +104,18 @@ Older versions and release notes are on the [Releases](https://github.com/Slipca
 The interface is available in English and Russian.
 
 **Install:** open `MindNotes-<version>.dmg` and drag MindNotes to Applications.
+
+---
+
+## 📱 MindNotes for iPad
+
+The same knowledge base on iPad, with **Apple Pencil**: Scribble handwriting into text and Drawing blocks with recognized
+handwriting. It opens the same workspace folder as the Mac (keep it in iCloud Drive), so notes stay in sync.
+Block editor, databases, templates, calendar, Notes AI, themes and widgets — like on the Mac.
+
+**Install:** MindNotes for iPad is not in the App Store. Download `MindNotes-iPad-<version>.ipa` and install it with your
+own Apple ID through [Sideloadly](https://sideloadly.io) or [AltStore](https://altstore.io), or build it from source.
+Step-by-step guide and source code: **[Slipcast-dev/MindNotes-iPad](https://github.com/Slipcast-dev/MindNotes-iPad)**.
 
 ---
 
