@@ -33,44 +33,26 @@
     <img class="art" src="assets/notebook.webp" alt="Открытый блокнот, к которому ведут записки с идеями, покупками и планом работ." width="860" height="495">
   </section>
 
-  <section class="demo" id="features" aria-labelledby="features-title">
-    <h2 id="features-title">Как устроено рабочее пространство</h2>
-    <div class="tabs" role="tablist" aria-label="Возможности MindNotes">
-      <button type="button" id="editor-tab" role="tab" aria-controls="editor" aria-selected="false" tabindex="-1">Блочный редактор</button>
-      <button type="button" id="database-tab" role="tab" aria-controls="database" aria-selected="true">Базы данных</button>
-      <button type="button" id="links-tab" role="tab" aria-controls="links" aria-selected="false" tabindex="-1">Связи между страницами</button>
+  <section class="diary-section" id="features" aria-labelledby="features-title">
+    <div class="diary-heading">
+      <h2 id="features-title">Запись в ежедневнике</h2>
+      <button type="button" class="diary-replay" hidden>↻ Повторить</button>
     </div>
-    <div class="window">
-      <aside class="sidebar" aria-label="Пример дерева страниц">
-        <div class="brand"><img src="assets/icon.png" alt="">MindNotes</div>
-        <ul><li>Мои страницы</li><li>⌄ Проекты</li><li class="current">Обустройство студии</li><li>Идеи</li><li>Архив</li></ul>
-      </aside>
-      <section class="panel" id="editor" role="tabpanel" aria-labelledby="editor-tab" tabindex="0" hidden>
-        <h3>План обустройства студии</h3>
-        <p>Сначала освободить рабочую зону, затем проверить свет и подобрать мебель.</p>
-        <ul class="checklist">
-          <li><label><input type="checkbox" checked> Снять размеры комнаты</label></li>
-          <li><label><input type="checkbox"> Составить список покупок</label></li>
-          <li><label><input type="checkbox"> Проверить освещение вечером</label></li>
-        </ul>
-      </section>
-      <section class="panel" id="database" role="tabpanel" aria-labelledby="database-tab" tabindex="0">
-        <h3>Обустройство студии</h3>
-        <table class="data" aria-label="Пример базы задач проекта">
-          <thead><tr><th scope="col">Задача</th><th scope="col">Статус</th><th scope="col">Срок</th></tr></thead>
-          <tbody>
-            <tr><td>Собрать референсы</td><td><span class="status">В работе</span></td><td>10 декабря</td></tr>
-            <tr><td>Составить смету</td><td><span class="status">Не начато</span></td><td>14 декабря</td></tr>
-            <tr><td>Замерить комнату</td><td><span class="status">Готово</span></td><td>5 декабря</td></tr>
-          </tbody>
-        </table>
-      </section>
-      <section class="panel" id="links" role="tabpanel" aria-labelledby="links-tab" tabindex="0" hidden>
-        <h3>Идеи для студии</h3>
-        <p>План работ и сроки собраны на странице <a href="#database" data-open-tab="database">«Обустройство студии»</a>.</p>
-        <div class="backlinks"><strong>Обратная ссылка</strong><p><a href="#editor" data-open-tab="editor">План обустройства студии</a></p></div>
-      </section>
-    </div>
+    <figure class="diary-scene">
+      <div class="diary" data-diary>
+        <div class="diary-page diary-page--left" aria-hidden="true">
+          <span class="diary-cover-title">MindNotes</span>
+        </div>
+        <div class="diary-page diary-page--right">
+          <p class="diary-label">План на сегодня</p>
+          <p class="diary-entry diary-entry--first">Собрать идеи.</p>
+          <p class="diary-entry diary-entry--second">Набросать план.</p>
+          <p class="diary-entry diary-entry--task"><span class="diary-check" aria-hidden="true"></span>Начать проект.</p>
+          <span class="diary-pen" aria-hidden="true"></span>
+        </div>
+        <div class="diary-cover" aria-hidden="true"><span>Ежедневник</span></div>
+      </div>
+    </figure>
   </section>
 
   <section class="install" id="download" aria-labelledby="install-title">

@@ -1,42 +1,23 @@
-const tabs = Array.from(document.querySelectorAll('[role="tab"]'));
-const tabList = document.querySelector('[role="tablist"]');
+const diary = document.querySelector('[data-diary]');
+const replay = document.querySelector('.diary-replay');
+const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
-// При выборе вкладки синхронизируем видимость панели и положение фокуса.
-function activateTab(selectedTab, focusTab = false) {
-  for (const tab of tabs) {
-    const selected = tab === selectedTab;
-    tab.setAttribute('aria-selected', String(selected));
-    tab.tabIndex = selected ? 0 : -1;
-    document.getElementById(tab.getAttribute('aria-controls')).hidden = !selected;
-  }
+// Ожидаем появления блока на экране, чтобы посетитель увидел раскрытие.
+if (!reducedMotion.matches && 'IntersectionObserver' in window) {
+  const observer = new IntersectionObserver(([entry]) => {
+    if (!entry.isIntersecting) return;
+    observer.disconnect();
+    diary.classList.add('is-playing');
+  }, { threshold: 0.45 });
 
-  if (focusTab) selectedTab.focus();
+  observer.observe(diary);
 }
 
-for (const tab of tabs) {
-  tab.addEventListener('click', () => activateTab(tab));
-}
-
-// Стрелки и Home/End позволяют переключать вкладки с клавиатуры.
-tabList.addEventListener('keydown', (event) => {
-  const currentIndex = tabs.indexOf(event.target);
-  const lastIndex = tabs.length - 1;
-  const nextPositions = {
-    ArrowLeft: (currentIndex + lastIndex) % tabs.length,
-    ArrowRight: (currentIndex + 1) % tabs.length,
-    Home: 0,
-    End: lastIndex,
-  };
-  if (currentIndex < 0 || !Object.hasOwn(nextPositions, event.key)) return;
-  event.preventDefault();
-  activateTab(tabs[nextPositions[event.key]], true);
-});
-
-// Внутренняя ссылка открывает вкладку, содержащую нужный пример.
-for (const link of document.querySelectorAll('[data-open-tab]')) {
-  link.addEventListener('click', (event) => {
-    event.preventDefault();
-    const tab = document.getElementById(link.dataset.openTab + '-tab');
-    activateTab(tab, true);
+// Два кадра позволяют браузеру применить состояние без анимации перед повтором.
+replay.hidden = false;
+replay.addEventListener('click', () => {
+  diary.classList.remove('is-playing');
+  requestAnimationFrame(() => {
+    requestAnimationFrame(() => diary.classList.add('is-playing'));
   });
-}
+});

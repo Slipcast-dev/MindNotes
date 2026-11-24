@@ -33,44 +33,26 @@
     <img class="art" src="assets/notebook.webp" alt="An open notebook linked to slips of paper with ideas, a shopping list, and a work plan." width="860" height="495">
   </section>
 
-  <section class="demo" id="features" aria-labelledby="features-title">
-    <h2 id="features-title">Explore the workspace</h2>
-    <div class="tabs" role="tablist" aria-label="MindNotes features">
-      <button type="button" id="editor-tab" role="tab" aria-controls="editor" aria-selected="false" tabindex="-1">Block editor</button>
-      <button type="button" id="database-tab" role="tab" aria-controls="database" aria-selected="true">Databases</button>
-      <button type="button" id="links-tab" role="tab" aria-controls="links" aria-selected="false" tabindex="-1">Linked pages</button>
+  <section class="diary-section" id="features" aria-labelledby="features-title">
+    <div class="diary-heading">
+      <h2 id="features-title">A page from the journal</h2>
+      <button type="button" class="diary-replay" hidden>↻ Replay</button>
     </div>
-    <div class="window">
-      <aside class="sidebar" aria-label="Sample page tree">
-        <div class="brand"><img src="assets/icon.png" alt="">MindNotes</div>
-        <ul><li>My pages</li><li>⌄ Projects</li><li class="current">Studio setup</li><li>Ideas</li><li>Archive</li></ul>
-      </aside>
-      <section class="panel" id="editor" role="tabpanel" aria-labelledby="editor-tab" tabindex="0" hidden>
-        <h3>Studio setup plan</h3>
-        <p>Clear the workspace, then check the lighting and choose furniture.</p>
-        <ul class="checklist">
-          <li><label><input type="checkbox" checked> Measure the room</label></li>
-          <li><label><input type="checkbox"> Make a shopping list</label></li>
-          <li><label><input type="checkbox"> Check the lighting in the evening</label></li>
-        </ul>
-      </section>
-      <section class="panel" id="database" role="tabpanel" aria-labelledby="database-tab" tabindex="0">
-        <h3>Studio setup</h3>
-        <table class="data" aria-label="Sample project task database">
-          <thead><tr><th scope="col">Task</th><th scope="col">Status</th><th scope="col">Due</th></tr></thead>
-          <tbody>
-            <tr><td>Gather references</td><td><span class="status">In progress</span></td><td>Dec 10</td></tr>
-            <tr><td>Draft the budget</td><td><span class="status">Not started</span></td><td>Dec 14</td></tr>
-            <tr><td>Measure the room</td><td><span class="status">Done</span></td><td>Dec 5</td></tr>
-          </tbody>
-        </table>
-      </section>
-      <section class="panel" id="links" role="tabpanel" aria-labelledby="links-tab" tabindex="0" hidden>
-        <h3>Studio ideas</h3>
-        <p>Find the schedule and deadlines on the <a href="#database" data-open-tab="database">Studio setup</a> page.</p>
-        <div class="backlinks"><strong>Backlink</strong><p><a href="#editor" data-open-tab="editor">Studio setup plan</a></p></div>
-      </section>
-    </div>
+    <figure class="diary-scene">
+      <div class="diary" data-diary>
+        <div class="diary-page diary-page--left" aria-hidden="true">
+          <span class="diary-cover-title">MindNotes</span>
+        </div>
+        <div class="diary-page diary-page--right">
+          <p class="diary-label">Today’s plan</p>
+          <p class="diary-entry diary-entry--first">Gather ideas.</p>
+          <p class="diary-entry diary-entry--second">Draft a plan.</p>
+          <p class="diary-entry diary-entry--task"><span class="diary-check" aria-hidden="true"></span>Start the project.</p>
+          <span class="diary-pen" aria-hidden="true"></span>
+        </div>
+        <div class="diary-cover" aria-hidden="true"><span>Journal</span></div>
+      </div>
+    </figure>
   </section>
 
   <section class="install" id="download" aria-labelledby="install-title">

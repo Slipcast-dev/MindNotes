@@ -7,7 +7,7 @@ a { color:inherit; text-underline-offset:.25em }
 button { font:inherit }
 :focus-visible { outline:2px solid var(--ink); outline-offset:5px }
 .wrap { width:min(var(--width),calc(100% - clamp(32px,7vw,112px))); margin-inline:auto }
-.top,.brand,.top nav,.actions,.tabs,.footer { display:flex; align-items:center }
+.top,.brand,.top nav,.actions,.footer { display:flex; align-items:center }
 .top { justify-content:space-between; min-height:82px; gap:24px }
 .brand { gap:10px; font-weight:780; font-size:1.55rem; letter-spacing:-.045em; text-decoration:none; white-space:nowrap }
 .brand img { width:43px; height:43px }
@@ -21,30 +21,7 @@ h1 { font-size:clamp(3.1rem,6.3vw,6rem); line-height:.99; letter-spacing:-.076em
 .hero p { margin:24px 0 28px; max-width:37ch; font-size:clamp(1.08rem,1.65vw,1.42rem); line-height:1.4 }
 .actions { gap:clamp(15px,2vw,30px); flex-wrap:wrap; font-weight:660 }
 .art { display:block; width:100%; height:auto }
-.demo { padding:32px 0 52px }
 h2 { font-size:clamp(1.9rem,3.6vw,3.1rem); letter-spacing:-.055em; line-height:1.1 }
-.tabs { gap:clamp(10px,2.6vw,34px); margin:17px 0; flex-wrap:wrap }
-.tabs button { border:0; border-bottom:3px solid transparent; background:white; padding:9px 2px; cursor:pointer; color:var(--muted); text-align:left }
-.tabs button:hover { color:var(--ink) }
-.tabs button[aria-selected="true"] { border-color:var(--ink); color:var(--ink); font-weight:700 }
-.window { display:grid; grid-template-columns:minmax(155px,22%) minmax(0,1fr); border:1px solid #9c9c9c; border-radius:10px; overflow:hidden; min-height:285px }
-.sidebar { background:var(--shade); border-right:1px solid var(--line); padding:17px }
-.sidebar .brand { font-size:1.08rem; margin-bottom:15px }
-.sidebar img { width:26px; height:26px }
-.sidebar ul { list-style:none; padding:0; margin:0; font-size:.88rem }
-.sidebar li { padding:5px 8px }
-.sidebar .current { background:#e5e5e5; border-radius:5px; padding-left:18px; font-weight:650 }
-.panel { padding:clamp(18px,3vw,35px) }
-.panel h3 { font-size:clamp(1.27rem,2.55vw,2rem); letter-spacing:-.045em; line-height:1.2; margin-bottom:14px }
-.panel p + p { margin-top:12px }
-.data { width:100%; border-collapse:collapse; font-size:.94rem }
-.data th,.data td { padding:9px 12px; text-align:left; border:1px solid var(--line) }
-.data th { background:var(--shade); font-weight:650 }
-.status { display:inline-block; border-radius:12px; background:#e9e9e9; padding:1px 8px; white-space:nowrap }
-.checklist { padding-left:0; list-style:none }
-.checklist li { margin:5px 0 }
-.checklist input { accent-color:#111 }
-.backlinks { border-top:1px solid var(--line); margin-top:17px; padding-top:12px }
 .install { border-top:1px solid var(--ink); padding:36px 0 48px }
 .install-grid { display:grid; grid-template-columns:1fr 1fr; gap:24px; margin-top:22px }
 .install h3 { margin-bottom:5px; font-size:1.2rem }
@@ -59,11 +36,6 @@ h2 { font-size:clamp(1.9rem,3.6vw,3.1rem); letter-spacing:-.055em; line-height:1
   .hero,.install-grid { grid-template-columns:1fr }
   .hero { gap:22px }
   .art { max-width:470px; margin:auto }
-  .window { grid-template-columns:1fr; min-height:0 }
-  .sidebar { display:none }
-  .data th,.data td { padding:7px 5px; font-size:.78rem }
-  .panel { padding:13px }
-  .status { padding-inline:5px; white-space:normal }
   .top nav a:last-child { display:none }
 }
 @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto } }
@@ -71,3 +43,46 @@ h2 { font-size:clamp(1.9rem,3.6vw,3.1rem); letter-spacing:-.055em; line-height:1
 .connections { margin-top:24px; padding-top:16px; border-top:1px solid var(--line) }
 .connections summary { cursor:pointer; font-weight:650 }
 .connections p { margin-top:8px; max-width:72ch }
+
+.diary-section { padding:32px 0 52px }
+.diary-heading { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px 24px; margin-bottom:20px }
+.diary-replay { min-height:44px; padding:8px 14px; border:1px solid var(--line); border-radius:7px; background:white; color:var(--ink); cursor:pointer }
+.diary-replay:hover { border-color:var(--ink) }
+.diary-scene { display:grid; place-items:center; margin:0; padding:clamp(20px,5vw,60px) clamp(12px,4vw,40px); overflow:hidden; border:1px solid var(--line); border-radius:10px; background:#f5f5f5 }
+.diary { position:relative; display:grid; grid-template-columns:3fr 5fr; isolation:isolate; width:min(100%,720px); perspective:1200px; transform:rotate(-2deg) }
+.diary-page { min-height:clamp(190px,32vw,325px); border:1px solid #aaa; box-shadow:0 4px 0 #d8d8d8,0 6px 0 #aaa,0 13px 20px #0002 }
+.diary-page--left { display:grid; place-items:center; text-align:center; border-radius:10px 0 0 10px; color:#666; background:linear-gradient(90deg,#fafafa 93%,#ddd) }
+.diary-cover-title { font:italic clamp(.78rem,2vw,1.5rem) Georgia,serif; padding:6px }
+.diary-page--right { position:relative; border-radius:0 10px 10px 0; padding:clamp(12px,3vw,30px) clamp(10px,4vw,38px); background:linear-gradient(90deg,#e0e0e0,white 6%) }
+.diary-label { font-size:clamp(.65rem,1.3vw,.88rem); letter-spacing:.13em; text-transform:uppercase; color:#555; margin-bottom:10px }
+.diary-entry { width:fit-content; max-width:100%; margin-bottom:9px; border-bottom:1px solid #ddd; font:italic clamp(.85rem,2.3vw,1.7rem)/1.45 Georgia,serif }
+.diary-entry--task { display:flex; align-items:baseline; gap:7px }
+.diary-check { position:relative; align-self:center; flex:0 0 .75em; height:.75em; border:1px solid #666; border-radius:2px }
+.diary-check::after { content:""; position:absolute; width:.45em; height:.25em; top:.04em; left:.11em; border:solid #111; border-width:0 0 2px 2px; transform:rotate(-46deg) }
+.diary-cover { display:none; position:absolute; inset:0 0 0 37.5%; place-items:center; border:1px solid #262626; border-radius:0 10px 10px 0; color:white; background:#1b1b1b; font:italic clamp(.9rem,2.7vw,1.7rem) Georgia,serif; transform-origin:left center; z-index:2 }
+.diary-cover span { border:1px solid #aaa; padding:8px 12px }
+.diary-pen { position:absolute; left:0; top:0; width:clamp(48px,11vw,110px); height:8px; background:#161616; border-radius:0 5px 5px 0; transform-origin:left center; opacity:0; pointer-events:none; z-index:1 }
+.diary-pen::before { content:""; position:absolute; right:100%; border:4px solid transparent; border-right:8px solid #555 }
+.diary.is-playing .diary-cover { display:grid; animation:diary-open 1.45s ease-in-out both }
+.diary.is-playing .diary-page--left { animation:diary-left 1.05s both }
+.diary.is-playing .diary-entry--first { animation:diary-write 1.25s steps(24,end) 1.6s both }
+.diary.is-playing .diary-entry--second { animation:diary-write 1.3s steps(24,end) 3.05s both }
+.diary.is-playing .diary-entry--task { animation:diary-write 1.2s steps(24,end) 4.6s both }
+.diary.is-playing .diary-pen { animation:diary-pen 4.5s linear 1.5s both }
+@keyframes diary-open { 0%,12% { transform:rotateY(0) } 76% { opacity:1 } 100% { transform:rotateY(-150deg); opacity:0; visibility:hidden } }
+@keyframes diary-left { 0%,28% { opacity:0 } 100% { opacity:1 } }
+@keyframes diary-write { from { clip-path:inset(0 100% 0 0) } to { clip-path:inset(0) } }
+@keyframes diary-pen {
+  0% { opacity:0; left:9%; top:0; transform:rotate(-58deg) }
+  4% { opacity:1; left:10%; top:calc(clamp(12px,3vw,30px) + 2.9em); transform:rotate(-47deg) }
+  30% { left:73%; top:calc(clamp(12px,3vw,30px) + 2.9em); transform:rotate(-43deg) }
+  34% { left:10%; top:calc(clamp(12px,3vw,30px) + 4.85em); transform:rotate(-51deg) }
+  63% { left:72%; top:calc(clamp(12px,3vw,30px) + 4.85em); transform:rotate(-42deg) }
+  69% { left:10%; top:calc(clamp(12px,3vw,30px) + 6.85em); transform:rotate(-50deg) }
+  95% { opacity:1; left:67%; top:calc(clamp(12px,3vw,30px) + 6.85em); transform:rotate(-44deg) }
+  100% { opacity:0; left:75%; top:calc(clamp(12px,3vw,30px) + 6em); transform:rotate(-56deg) }
+}
+@media (prefers-reduced-motion:reduce) {
+  .diary.is-playing * { animation:none }
+  .diary.is-playing .diary-cover,.diary-replay { display:none }
+}
