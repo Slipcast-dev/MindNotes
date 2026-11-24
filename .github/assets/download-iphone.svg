@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="268" height="56" viewBox="0 0 268 56" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2A1630"/><stop offset="1" stop-color="#0B0A0D"/></linearGradient></defs>
+  <rect x="1" y="1" width="266" height="54" rx="14" fill="url(#g)" stroke="#FF3B4E" stroke-opacity="0.8" stroke-width="1.5"/>
+  <g transform="translate(20,11)" fill="none" stroke="#FFFFFF" stroke-width="2"><rect x="1" y="1" width="18" height="32" rx="4.5"/><rect x="7" y="4" width="6" height="2" rx="1" fill="#FFFFFF" stroke="none"/><rect x="7" y="29" width="6" height="1.6" rx="0.8" fill="#FFFFFF" stroke="none"/></g>
+  <text x="54" y="25" font-size="16" font-weight="700" fill="#FFFFFF">Download for iPhone</text>
+  <text x="54" y="43" font-size="12" fill="#E9DFC8" fill-opacity="0.75">iOS 26+ · iPhone 12 and later · .ipa</text>
+</svg>

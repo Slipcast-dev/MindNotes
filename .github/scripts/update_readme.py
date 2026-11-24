@@ -6,13 +6,13 @@
 - Writes shields.io endpoint JSON files (<product>-version.json, <product>-downloads.json,
   total-downloads.json) into the directory given as the first argument.
 
-Products are told apart by tag prefix: app `v…`, iPad `ipad-v…`, Web Clipper `webclipper-v…`, GitHub `github-v…`.
-Downloads count installer files only (.dmg, and .ipa for iPad), summed over all releases of the product.
+Products are told apart by tag prefix: app `v…`, iPad `ipad-v…`, iPhone `iphone-v…`, Web Clipper `webclipper-v…`, GitHub `github-v…`.
+Downloads count installer files only (.dmg, and .ipa for iPad and iPhone), summed over all releases of the product.
 """
 import json, os, pathlib, re, sys, urllib.request
 
 REPO = os.environ.get("GITHUB_REPOSITORY", "Slipcast-dev/MindNotes")
-PRODUCTS = {"app": "v", "ipad": "ipad-v", "webclipper": "webclipper-v", "github": "github-v"}
+PRODUCTS = {"app": "v", "ipad": "ipad-v", "iphone": "iphone-v", "webclipper": "webclipper-v", "github": "github-v"}
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 READMES = [ROOT / "README.md", ROOT / "README.ru.md"]
 

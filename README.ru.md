@@ -9,6 +9,7 @@
   <img src="https://img.shields.io/badge/macOS-15%2B-2A1630?style=flat-square&logo=apple&logoColor=white&labelColor=1B1220" alt="macOS 15+">
   <img src="https://img.shields.io/badge/Apple%20Silicon-native-2A1630?style=flat-square&labelColor=1B1220" alt="Apple Silicon">
   <img src="https://img.shields.io/badge/iPadOS-18%2B-2A1630?style=flat-square&logo=apple&logoColor=white&labelColor=1B1220" alt="iPadOS 18+">
+  <img src="https://img.shields.io/badge/iOS-26%2B-2A1630?style=flat-square&logo=apple&logoColor=white&labelColor=1B1220" alt="iOS 26+">
 </p>
 
 <p align="center"><a href="README.md">English</a> · <b>Русский</b></p>
@@ -22,6 +23,8 @@
   <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/v3.5.0/MindNotes-3.5.0.dmg"><!--dl:app--><img src=".github/assets/download-app-ru.svg" alt="Скачать MindNotes для Mac" height="56"></a>
   &nbsp;
   <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/ipad-v3.5.0/MindNotes-iPad-3.5.0.ipa"><!--dl:ipad--><img src=".github/assets/download-ipad-ru.svg" alt="Скачать MindNotes для iPad" height="56"></a>
+  &nbsp;
+  <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/iphone-v3.5.0/MindNotes-iPhone-3.5.0.ipa"><!--dl:iphone--><img src=".github/assets/download-iphone-ru.svg" alt="Скачать MindNotes для iPhone" height="56"></a>
 </p>
 
 ---
@@ -55,6 +58,16 @@
     </td>
   </tr>
   <tr>
+    <td align="center" colspan="2" valign="top">
+      <img src=".github/assets/icon-app.png" width="72" alt=""><br>
+      <b>MindNotes для iPhone</b><br>
+      <sub>Виджеты на экране блокировки, вместе с Mac и iPad</sub><br><br>
+      <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fiphone-version.json" alt="Version">
+      <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=%D1%81%D0%BA%D0%B0%D1%87%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fiphone-downloads.json" alt="Downloads"><br><br>
+      <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/iphone-v3.5.0/MindNotes-iPhone-3.5.0.ipa"><!--dl:iphone--><img src=".github/assets/download-iphone-ru.svg" alt="Скачать MindNotes для iPhone" height="48"></a>
+    </td>
+  </tr>
+  <tr>
     <th align="center" colspan="2">🧩 Плагины <sub>(нужна MindNotes для Mac)</sub></th>
   </tr>
   <tr>
@@ -79,10 +92,10 @@
 
 </div>
 
-**Системы:** Mac на Apple Silicon с macOS 15 Sequoia или новее; iPad — iPadOS 18 или новее. Плагинам нужна MindNotes 3.0.0 или новее.
+**Системы:** Mac на Apple Silicon с macOS 15 Sequoia или новее; iPad — iPadOS 18 или новее; iPhone — iOS 26 или новее (iPhone 12 и новее, SE 3). Плагинам нужна MindNotes 3.0.0 или новее.
 **Обновления:** после установки MindNotes сама находит и ставит новые версии приложения и плагинов.
 Прошлые версии и описания изменений — на странице [Releases](https://github.com/Slipcast-dev/MindNotes/releases)
-(приложение — `v…`, iPad — `ipad-v…`, Web Clipper — `webclipper-v…`, GitHub — `github-v…`).
+(приложение — `v…`, iPad — `ipad-v…`, iPhone — `iphone-v…`, Web Clipper — `webclipper-v…`, GitHub — `github-v…`).
 
 ---
 
@@ -123,6 +136,18 @@
 **Установка:** MindNotes для iPad нет в App Store. Скачайте `MindNotes-iPad-<версия>.ipa` и установите его со своим
 Apple ID через [Sideloadly](https://sideloadly.io) или [AltStore](https://altstore.io) или соберите из исходников.
 Пошаговая инструкция и исходный код: **[Slipcast-dev/MindNotes-iPad](https://github.com/Slipcast-dev/MindNotes-iPad)**.
+
+---
+
+## 📱 MindNotes для iPhone
+
+Та же база знаний на iPhone: боковая панель — главный экран, страницы открываются поверх неё, панель над клавиатурой,
+рисунок пальцем, базы данных и календарь под узкий экран, виджеты на экране «Домой» и **экране блокировки**, кнопка
+«Новая страница» в **Пункте управления**. Открывает ту же папку пространства, что Mac и iPad (держите её в iCloud Drive).
+
+**Установка:** MindNotes для iPhone нет в App Store. Скачайте `MindNotes-iPhone-<версия>.ipa` и установите его со своим
+Apple ID через [Sideloadly](https://sideloadly.io) или [AltStore](https://altstore.io) либо соберите из исходников.
+Пошаговая инструкция и исходный код: **[Slipcast-dev/MindNotes-iPhone](https://github.com/Slipcast-dev/MindNotes-iPhone)**.
 
 ---
 

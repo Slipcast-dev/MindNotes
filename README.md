@@ -9,6 +9,7 @@
   <img src="https://img.shields.io/badge/macOS-15%2B-2A1630?style=flat-square&logo=apple&logoColor=white&labelColor=1B1220" alt="macOS 15+">
   <img src="https://img.shields.io/badge/Apple%20silicon-native-2A1630?style=flat-square&labelColor=1B1220" alt="Apple silicon">
   <img src="https://img.shields.io/badge/iPadOS-18%2B-2A1630?style=flat-square&logo=apple&logoColor=white&labelColor=1B1220" alt="iPadOS 18+">
+  <img src="https://img.shields.io/badge/iOS-26%2B-2A1630?style=flat-square&logo=apple&logoColor=white&labelColor=1B1220" alt="iOS 26+">
 </p>
 
 <p align="center"><b>English</b> · <a href="README.ru.md">Русский</a></p>
@@ -22,6 +23,8 @@
   <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/v3.5.0/MindNotes-3.5.0.dmg"><!--dl:app--><img src=".github/assets/download-app.svg" alt="Download MindNotes for Mac" height="56"></a>
   &nbsp;
   <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/ipad-v3.5.0/MindNotes-iPad-3.5.0.ipa"><!--dl:ipad--><img src=".github/assets/download-ipad.svg" alt="Download MindNotes for iPad" height="56"></a>
+  &nbsp;
+  <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/iphone-v3.5.0/MindNotes-iPhone-3.5.0.ipa"><!--dl:iphone--><img src=".github/assets/download-iphone.svg" alt="Download MindNotes for iPhone" height="56"></a>
 </p>
 
 ---
@@ -55,6 +58,16 @@ One click downloads the latest `.dmg`; the buttons always point to the newest ve
     </td>
   </tr>
   <tr>
+    <td align="center" colspan="2" valign="top">
+      <img src=".github/assets/icon-app.png" width="72" alt=""><br>
+      <b>MindNotes for iPhone</b><br>
+      <sub>Lock Screen widgets, syncs with Mac and iPad</sub><br><br>
+      <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=version&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fiphone-version.json" alt="Version">
+      <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=downloads&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fiphone-downloads.json" alt="Downloads"><br><br>
+      <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/iphone-v3.5.0/MindNotes-iPhone-3.5.0.ipa"><!--dl:iphone--><img src=".github/assets/download-iphone.svg" alt="Download MindNotes for iPhone" height="48"></a>
+    </td>
+  </tr>
+  <tr>
     <th align="center" colspan="2">🧩 Plugins <sub>(need MindNotes for Mac)</sub></th>
   </tr>
   <tr>
@@ -79,10 +92,10 @@ One click downloads the latest `.dmg`; the buttons always point to the newest ve
 
 </div>
 
-**Requirements:** a Mac with Apple silicon and macOS 15 Sequoia or later; iPad — iPadOS 18 or later. Plugins need MindNotes 3.0.0 or later.
+**Requirements:** a Mac with Apple silicon and macOS 15 Sequoia or later; iPad — iPadOS 18 or later; iPhone — iOS 26 or later (iPhone 12 and later, SE 3). Plugins need MindNotes 3.0.0 or later.
 **Updates:** once installed, MindNotes finds and installs new versions of the app and its plugins by itself.
 Older versions and release notes are on the [Releases](https://github.com/Slipcast-dev/MindNotes/releases) page
-(app — `v…`, iPad — `ipad-v…`, Web Clipper — `webclipper-v…`, GitHub — `github-v…`).
+(app — `v…`, iPad — `ipad-v…`, iPhone — `iphone-v…`, Web Clipper — `webclipper-v…`, GitHub — `github-v…`).
 
 ---
 
@@ -123,6 +136,19 @@ Block editor, databases, templates, calendar, Notes AI, themes and widgets — l
 **Install:** MindNotes for iPad is not in the App Store. Download `MindNotes-iPad-<version>.ipa` and install it with your
 own Apple ID through [Sideloadly](https://sideloadly.io) or [AltStore](https://altstore.io), or build it from source.
 Step-by-step guide and source code: **[Slipcast-dev/MindNotes-iPad](https://github.com/Slipcast-dev/MindNotes-iPad)**.
+
+---
+
+## 📱 MindNotes for iPhone
+
+The same knowledge base on iPhone: the sidebar is the home screen, pages open on top of it, a keyboard bar above the
+keyboard, drawing with your finger, databases and calendar laid out for a narrow screen, widgets on the Home Screen and
+the **Lock Screen**, and a New page button in **Control Center**. It opens the same workspace folder as the Mac and iPad
+(keep it in iCloud Drive).
+
+**Install:** MindNotes for iPhone is not in the App Store. Download `MindNotes-iPhone-<version>.ipa` and install it with
+your own Apple ID through [Sideloadly](https://sideloadly.io) or [AltStore](https://altstore.io), or build it from source.
+Step-by-step guide and source code: **[Slipcast-dev/MindNotes-iPhone](https://github.com/Slipcast-dev/MindNotes-iPhone)**.
 
 ---
 
