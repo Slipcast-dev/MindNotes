@@ -1,12 +1,104 @@
 <!doctype html>
-<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Личная база знаний для Mac и iPad</title><link rel="stylesheet" href="style.css"><link rel="icon" href="assets/icon.png"></head>
-<body><main>
-<a class="lang" href="index.html">English</a>
-<header><img src="assets/icon.png" alt=""><div><h1>MindNotes</h1><p class="sub">Личная база знаний для Mac и iPad</p></div></header>
-<p>Личная локальная база знаний для Mac и iPad: страницы, блочный редактор, базы данных как в Notion, поиск, календарь и необязательный ИИ. Заметки хранятся в выбранной вами папке; учётная запись MindNotes не нужна.</p>
-<p><a class="btn" href="https://github.com/Slipcast-dev/MindNotes/releases/latest">Скачать для Mac</a><a class="btn" href="https://github.com/Slipcast-dev/MindNotes-iPad/blob/main/README.ru.md">Установить на iPad</a></p>
-<div class="card"><h3>Подключение Google</h3><p>Если вы сами подключите учётную запись Google (Настройки → Подключения), Notes AI сможет искать и читать файлы Google Диска и письма Gmail, а события и задачи Google Календаря — синхронизироваться с вашими базами. Всё работает на вашем устройстве. Подробнее — в <a href="privacy.ru.html">политике конфиденциальности</a>.</p></div>
-<h2>Ссылки</h2><ul><li><a href="privacy.ru.html">Политика конфиденциальности</a></li><li><a href="https://github.com/Slipcast-dev/MindNotes">Загрузки и описания выпусков</a></li><li><a href="https://github.com/Slipcast-dev/MindNotes-iPad">MindNotes для iPad</a></li><li>Поддержка: <a href="https://github.com/Slipcast-dev/MindNotes/issues">задачи на GitHub</a></li></ul>
-<footer>© 2026 Slipcast-dev · <a href="https://github.com/Slipcast-dev/MindNotes">github.com/Slipcast-dev/MindNotes</a></footer>
-</main></body></html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="MindNotes — личная база знаний для Mac и iPad.">
+<title>MindNotes — от заметки до базы знаний</title>
+<link rel="icon" href="assets/icon.png">
+<link rel="stylesheet" href="landing.css">
+</head>
+<body id="top">
+<header class="top wrap">
+  <a href="#top" class="brand"><img src="assets/icon.png" alt="">MindNotes</a>
+  <nav aria-label="Основная навигация">
+    <a href="#features">Возможности</a>
+    <a href="#ipad">Для iPad</a>
+    <a href="privacy.ru.html">Конфиденциальность</a>
+    <a href="https://github.com/Slipcast-dev/MindNotes">GitHub ↗</a>
+    <a href="index.html" lang="en" hreflang="en" aria-label="English">EN</a>
+    <a href="#download" class="button">Скачать</a>
+  </nav>
+</header>
+<main class="wrap">
+  <section class="hero" aria-labelledby="title">
+    <div>
+      <h1 id="title">От заметки до базы знаний</h1>
+      <p>Страницы, проекты и базы данных на Mac и iPad. Заметки хранятся в выбранной вами папке.</p>
+      <div class="actions">
+        <a class="button" href="https://github.com/Slipcast-dev/MindNotes/releases/latest">Скачать для Mac</a>
+        <a href="#ipad">Установить на iPad ↗</a>
+      </div>
+    </div>
+    <img class="art" src="assets/notebook.webp" alt="Открытый блокнот, к которому ведут записки с идеями, покупками и планом работ." width="860" height="495">
+  </section>
+
+  <section class="demo" id="features" aria-labelledby="features-title">
+    <h2 id="features-title">Как устроено рабочее пространство</h2>
+    <div class="tabs" role="tablist" aria-label="Возможности MindNotes">
+      <button type="button" id="editor-tab" role="tab" aria-controls="editor" aria-selected="false" tabindex="-1">Блочный редактор</button>
+      <button type="button" id="database-tab" role="tab" aria-controls="database" aria-selected="true">Базы данных</button>
+      <button type="button" id="links-tab" role="tab" aria-controls="links" aria-selected="false" tabindex="-1">Связи между страницами</button>
+    </div>
+    <div class="window">
+      <aside class="sidebar" aria-label="Пример дерева страниц">
+        <div class="brand"><img src="assets/icon.png" alt="">MindNotes</div>
+        <ul><li>Мои страницы</li><li>⌄ Проекты</li><li class="current">Обустройство студии</li><li>Идеи</li><li>Архив</li></ul>
+      </aside>
+      <section class="panel" id="editor" role="tabpanel" aria-labelledby="editor-tab" tabindex="0" hidden>
+        <h3>План обустройства студии</h3>
+        <p>Сначала освободить рабочую зону, затем проверить свет и подобрать мебель.</p>
+        <ul class="checklist">
+          <li><label><input type="checkbox" checked> Снять размеры комнаты</label></li>
+          <li><label><input type="checkbox"> Составить список покупок</label></li>
+          <li><label><input type="checkbox"> Проверить освещение вечером</label></li>
+        </ul>
+      </section>
+      <section class="panel" id="database" role="tabpanel" aria-labelledby="database-tab" tabindex="0">
+        <h3>Обустройство студии</h3>
+        <table class="data" aria-label="Пример базы задач проекта">
+          <thead><tr><th scope="col">Задача</th><th scope="col">Статус</th><th scope="col">Срок</th></tr></thead>
+          <tbody>
+            <tr><td>Собрать референсы</td><td><span class="status">В работе</span></td><td>10 декабря</td></tr>
+            <tr><td>Составить смету</td><td><span class="status">Не начато</span></td><td>14 декабря</td></tr>
+            <tr><td>Замерить комнату</td><td><span class="status">Готово</span></td><td>5 декабря</td></tr>
+          </tbody>
+        </table>
+      </section>
+      <section class="panel" id="links" role="tabpanel" aria-labelledby="links-tab" tabindex="0" hidden>
+        <h3>Идеи для студии</h3>
+        <p>План работ и сроки собраны на странице <a href="#database" data-open-tab="database">«Обустройство студии»</a>.</p>
+        <div class="backlinks"><strong>Обратная ссылка</strong><p><a href="#editor" data-open-tab="editor">План обустройства студии</a></p></div>
+      </section>
+    </div>
+  </section>
+
+  <section class="install" id="download" aria-labelledby="install-title">
+    <h2 id="install-title">Установите MindNotes</h2>
+    <div class="install-grid">
+      <div>
+        <h3>Mac</h3>
+        <p>Apple Silicon и macOS 15 или новее. Откройте DMG и перетащите приложение в «Программы».</p>
+        <a href="https://github.com/Slipcast-dev/MindNotes/releases/latest">Открыть последний релиз ↗</a>
+      </div>
+      <div id="ipad">
+        <h3>iPad</h3>
+        <p>iPadOS 18 или новее. Инструкция на GitHub описывает установку через Sideloadly или AltStore.</p>
+        <a href="https://github.com/Slipcast-dev/MindNotes-iPad/blob/main/README.ru.md">Открыть инструкцию для iPad ↗</a>
+      </div>
+    </div>
+    <details class="connections">
+      <summary>Подключение Google</summary>
+      <p>Если вы подключите аккаунт Google в настройках, Notes AI сможет искать и читать файлы Google Диска и письма Gmail. События и задачи Google Календаря можно синхронизировать с базами MindNotes. Подробности — в <a href="privacy.ru.html">политике конфиденциальности</a>.</p>
+    </details>
+  </section>
+</main>
+<footer class="footer wrap">
+  <span>MindNotes · Slipcast-dev</span>
+  <a href="privacy.ru.html">Конфиденциальность</a>
+  <a href="https://github.com/Slipcast-dev/MindNotes/issues">Поддержка ↗</a>
+  <a href="https://github.com/Slipcast-dev/MindNotes/releases">История выпусков ↗</a>
+</footer>
+<script src="landing.js"></script>
+</body>
+</html>

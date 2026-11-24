@@ -1,12 +1,104 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Personal knowledge base for Mac and iPad</title><link rel="stylesheet" href="style.css"><link rel="icon" href="assets/icon.png"></head>
-<body><main>
-<a class="lang" href="index.ru.html">Русский</a>
-<header><img src="assets/icon.png" alt=""><div><h1>MindNotes</h1><p class="sub">Personal knowledge base for Mac and iPad</p></div></header>
-<p>A personal, local knowledge base for Mac and iPad: pages, a block editor, Notion-style databases, search, a calendar and optional AI. Your notes live in a folder you choose; no MindNotes account is needed.</p>
-<p><a class="btn" href="https://github.com/Slipcast-dev/MindNotes/releases/latest">Download for Mac</a><a class="btn" href="https://github.com/Slipcast-dev/MindNotes-iPad#%EF%B8%8F-install">Install on iPad</a></p>
-<div class="card"><h3>Google connections</h3><p>If you choose to connect a Google account (Settings → Connections), MindNotes can let Notes AI search and read your Google Drive files and Gmail messages and sync Google Calendar events and tasks with your databases. Everything runs on your device. See the <a href="privacy.html">privacy policy</a>.</p></div>
-<h2>Links</h2><ul><li><a href="privacy.html">Privacy policy</a></li><li><a href="https://github.com/Slipcast-dev/MindNotes">Downloads and release notes</a></li><li><a href="https://github.com/Slipcast-dev/MindNotes-iPad">MindNotes for iPad</a></li><li>Support: <a href="https://github.com/Slipcast-dev/MindNotes/issues">GitHub issues</a></li></ul>
-<footer>© 2026 Slipcast-dev · <a href="https://github.com/Slipcast-dev/MindNotes">github.com/Slipcast-dev/MindNotes</a></footer>
-</main></body></html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="MindNotes is a personal knowledge base for Mac and iPad.">
+<title>MindNotes — from a note to a knowledge base</title>
+<link rel="icon" href="assets/icon.png">
+<link rel="stylesheet" href="landing.css">
+</head>
+<body id="top">
+<header class="top wrap">
+  <a href="#top" class="brand"><img src="assets/icon.png" alt="">MindNotes</a>
+  <nav aria-label="Main navigation">
+    <a href="#features">Features</a>
+    <a href="#ipad">For iPad</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="https://github.com/Slipcast-dev/MindNotes">GitHub ↗</a>
+    <a href="index.ru.html" lang="ru" hreflang="ru" aria-label="Русский">RU</a>
+    <a href="#download" class="button">Download</a>
+  </nav>
+</header>
+<main class="wrap">
+  <section class="hero" aria-labelledby="title">
+    <div>
+      <h1 id="title">From a note to a knowledge base</h1>
+      <p>Pages, projects, and databases on Mac and iPad. Your notes live in a folder you choose.</p>
+      <div class="actions">
+        <a class="button" href="https://github.com/Slipcast-dev/MindNotes/releases/latest">Download for Mac</a>
+        <a href="#ipad">Install on iPad ↗</a>
+      </div>
+    </div>
+    <img class="art" src="assets/notebook.webp" alt="An open notebook linked to slips of paper with ideas, a shopping list, and a work plan." width="860" height="495">
+  </section>
+
+  <section class="demo" id="features" aria-labelledby="features-title">
+    <h2 id="features-title">Explore the workspace</h2>
+    <div class="tabs" role="tablist" aria-label="MindNotes features">
+      <button type="button" id="editor-tab" role="tab" aria-controls="editor" aria-selected="false" tabindex="-1">Block editor</button>
+      <button type="button" id="database-tab" role="tab" aria-controls="database" aria-selected="true">Databases</button>
+      <button type="button" id="links-tab" role="tab" aria-controls="links" aria-selected="false" tabindex="-1">Linked pages</button>
+    </div>
+    <div class="window">
+      <aside class="sidebar" aria-label="Sample page tree">
+        <div class="brand"><img src="assets/icon.png" alt="">MindNotes</div>
+        <ul><li>My pages</li><li>⌄ Projects</li><li class="current">Studio setup</li><li>Ideas</li><li>Archive</li></ul>
+      </aside>
+      <section class="panel" id="editor" role="tabpanel" aria-labelledby="editor-tab" tabindex="0" hidden>
+        <h3>Studio setup plan</h3>
+        <p>Clear the workspace, then check the lighting and choose furniture.</p>
+        <ul class="checklist">
+          <li><label><input type="checkbox" checked> Measure the room</label></li>
+          <li><label><input type="checkbox"> Make a shopping list</label></li>
+          <li><label><input type="checkbox"> Check the lighting in the evening</label></li>
+        </ul>
+      </section>
+      <section class="panel" id="database" role="tabpanel" aria-labelledby="database-tab" tabindex="0">
+        <h3>Studio setup</h3>
+        <table class="data" aria-label="Sample project task database">
+          <thead><tr><th scope="col">Task</th><th scope="col">Status</th><th scope="col">Due</th></tr></thead>
+          <tbody>
+            <tr><td>Gather references</td><td><span class="status">In progress</span></td><td>Dec 10</td></tr>
+            <tr><td>Draft the budget</td><td><span class="status">Not started</span></td><td>Dec 14</td></tr>
+            <tr><td>Measure the room</td><td><span class="status">Done</span></td><td>Dec 5</td></tr>
+          </tbody>
+        </table>
+      </section>
+      <section class="panel" id="links" role="tabpanel" aria-labelledby="links-tab" tabindex="0" hidden>
+        <h3>Studio ideas</h3>
+        <p>Find the schedule and deadlines on the <a href="#database" data-open-tab="database">Studio setup</a> page.</p>
+        <div class="backlinks"><strong>Backlink</strong><p><a href="#editor" data-open-tab="editor">Studio setup plan</a></p></div>
+      </section>
+    </div>
+  </section>
+
+  <section class="install" id="download" aria-labelledby="install-title">
+    <h2 id="install-title">Install MindNotes</h2>
+    <div class="install-grid">
+      <div>
+        <h3>Mac</h3>
+        <p>Apple silicon and macOS 15 or later. Open the DMG and drag MindNotes into Applications.</p>
+        <a href="https://github.com/Slipcast-dev/MindNotes/releases/latest">View the latest release ↗</a>
+      </div>
+      <div id="ipad">
+        <h3>iPad</h3>
+        <p>iPadOS 18 or later. The GitHub guide explains how to install using Sideloadly or AltStore.</p>
+        <a href="https://github.com/Slipcast-dev/MindNotes-iPad#%EF%B8%8F-install">View iPad installation guide ↗</a>
+      </div>
+    </div>
+    <details class="connections">
+      <summary>Google connections</summary>
+      <p>If you connect a Google account in Settings, Notes AI can search and read Google Drive files and Gmail messages. You can sync Google Calendar events and tasks with MindNotes databases. See the <a href="privacy.html">privacy policy</a> for details.</p>
+    </details>
+  </section>
+</main>
+<footer class="footer wrap">
+  <span>MindNotes · Slipcast-dev</span>
+  <a href="privacy.html">Privacy</a>
+  <a href="https://github.com/Slipcast-dev/MindNotes/issues">Support ↗</a>
+  <a href="https://github.com/Slipcast-dev/MindNotes/releases">Release history ↗</a>
+</footer>
+<script src="landing.js"></script>
+</body>
+</html>
