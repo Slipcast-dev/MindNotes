@@ -23,7 +23,7 @@
 <main class="wrap">
   <section class="hero" aria-labelledby="title">
     <div>
-      <h1 id="title">От заметки до базы знаний</h1>
+      <h1 id="title" data-ink-reveal>От заметки до базы знаний</h1>
     </div>
     <figure class="ink-figure">
       <div class="ink-art" data-ink-art>
@@ -42,7 +42,7 @@
     </figure>
   </section>
   <section class="features" aria-label="Возможности MindNotes">
-    <ul class="feature-trail">
+    <ul class="feature-trail" data-ink-reveal>
         <li class="feature-slip"><h2>Связанные заметки</h2><p>Переходи от одной идеи к другой по ссылкам.</p></li>
         <li class="feature-slip"><h2>Страницы проектов</h2><p>Собирай планы и материалы проекта вместе.</p></li>
         <li class="feature-slip"><h2>Базы данных</h2><p>Веди списки задач и отслеживай их статус.</p></li>
@@ -51,8 +51,8 @@
   </section>
   <section class="workspace" aria-labelledby="workspace-title">
     <div class="workspace-copy">
-      <h2 id="workspace-title">Одна мысль цепляется за другую</h2>
-      <p>Идея, записанная на бегу, находит пару в старой заметке. Между ними протягивается тонкая нить, и вот у разрозненных мыслей уже есть общий замысел.</p>
+      <h2 id="workspace-title" data-ink-reveal>Одна мысль цепляется за другую</h2>
+      <p data-ink-reveal>Идея, записанная на бегу, находит пару в старой заметке. Между ними протягивается тонкая нить, и вот у разрозненных мыслей уже есть общий замысел.</p>
       <div class="thought-thread" aria-hidden="true">
         <svg viewBox="0 0 820 120" preserveAspectRatio="none" focusable="false">
           <path d="M714 4 C660 13 674 46 607 53 S520 29 520 51 C520 68 574 57 555 41 C525 13 470 83 410 113"/>
@@ -61,14 +61,21 @@
         </svg>
       </div>
     </div>
-    <figure class="workspace-art">
+    <figure class="workspace-art" data-ink-reveal>
       <img src="assets/paper-staircase.webp" width="1080" height="720" loading="lazy" decoding="async" alt="Разрозненные листы складываются в парящую лестницу из бумаги.">
     </figure>
   </section>
   <figure class="author-note">
-    <img src="assets/paper-crane.webp" width="680" height="453" loading="lazy" decoding="async" alt="">
-    <figcaption>Иногда следующая идея прячется в заметке, которую ты записал месяц назад. Свяжи её с тем, над чем работаешь сегодня, и у старой мысли появится новая жизнь.</figcaption>
+    <img data-ink-reveal src="assets/paper-crane.webp" width="680" height="453" loading="lazy" decoding="async" alt="">
+    <figcaption data-ink-reveal>Иногда следующая идея прячется в заметке, которую ты записал месяц назад. Свяжи её с тем, над чем работаешь сегодня, и у старой мысли появится новая жизнь.</figcaption>
   </figure>
+  <section class="lamplight" aria-labelledby="lamplight-title">
+    <div data-ink-reveal>
+      <h2 id="lamplight-title">Дать мысли немного света</h2>
+      <p>Бывает, целый день ищешь ответ, а он лежит в двух строках на разных страницах. Открой их рядом. Иногда достаточно увидеть обе сразу, чтобы заметить ход, который раньше ускользал.</p>
+    </div>
+    <img data-ink-reveal src="assets/paper-lamp.webp" width="920" height="613" loading="lazy" decoding="async" alt="Настольная лампа из сложенной бумаги освещает две связанные заметки.">
+  </section>
 </main>
 <footer class="footer wrap">
   <span>MindNotes · Slipcast-dev</span>

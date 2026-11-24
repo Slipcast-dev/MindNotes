@@ -23,7 +23,7 @@
 <main class="wrap">
   <section class="hero" aria-labelledby="title">
     <div>
-      <h1 id="title">From a note to a knowledge base</h1>
+      <h1 id="title" data-ink-reveal>From a note to a knowledge base</h1>
     </div>
     <figure class="ink-figure">
       <div class="ink-art" data-ink-art>
@@ -42,7 +42,7 @@
     </figure>
   </section>
   <section class="features" aria-label="MindNotes features">
-    <ul class="feature-trail">
+    <ul class="feature-trail" data-ink-reveal>
         <li class="feature-slip"><h2>Linked notes</h2><p>Follow links from one idea to another.</p></li>
         <li class="feature-slip"><h2>Project pages</h2><p>Keep plans and project materials together.</p></li>
         <li class="feature-slip"><h2>Databases</h2><p>Organize tasks and track their status.</p></li>
@@ -51,8 +51,8 @@
   </section>
   <section class="workspace" aria-labelledby="workspace-title">
     <div class="workspace-copy">
-      <h2 id="workspace-title">One thought catches on another</h2>
-      <p>An idea jotted down in a hurry finds its match in an old note. A thread runs between them, and two stray thoughts begin to take the shape of a project.</p>
+      <h2 id="workspace-title" data-ink-reveal>One thought catches on another</h2>
+      <p data-ink-reveal>An idea jotted down in a hurry finds its match in an old note. A thread runs between them, and two stray thoughts begin to take the shape of a project.</p>
       <div class="thought-thread" aria-hidden="true">
         <svg viewBox="0 0 820 120" preserveAspectRatio="none" focusable="false">
           <path d="M714 4 C660 13 674 46 607 53 S520 29 520 51 C520 68 574 57 555 41 C525 13 470 83 410 113"/>
@@ -61,14 +61,21 @@
         </svg>
       </div>
     </div>
-    <figure class="workspace-art">
+    <figure class="workspace-art" data-ink-reveal>
       <img src="assets/paper-staircase.webp" width="1080" height="720" loading="lazy" decoding="async" alt="Scattered sheets come together into a floating paper staircase.">
     </figure>
   </section>
   <figure class="author-note">
-    <img src="assets/paper-crane.webp" width="680" height="453" loading="lazy" decoding="async" alt="">
-    <figcaption>Sometimes your next idea is hiding in a note you wrote a month ago. Link it to what you’re working on today and see where that old thought takes you.</figcaption>
+    <img data-ink-reveal src="assets/paper-crane.webp" width="680" height="453" loading="lazy" decoding="async" alt="">
+    <figcaption data-ink-reveal>Sometimes your next idea is hiding in a note you wrote a month ago. Link it to what you’re working on today and see where that old thought takes you.</figcaption>
   </figure>
+  <section class="lamplight" aria-labelledby="lamplight-title">
+    <div data-ink-reveal>
+      <h2 id="lamplight-title">Give the thought a little light</h2>
+      <p>You can spend all day looking for an answer that’s already there, in two lines on different pages. Open them side by side. Seeing them together can reveal a way forward you kept missing.</p>
+    </div>
+    <img data-ink-reveal src="assets/paper-lamp.webp" width="920" height="613" loading="lazy" decoding="async" alt="A lamp folded from paper illuminates two connected notes.">
+  </section>
 </main>
 <footer class="footer wrap">
   <span>MindNotes · Slipcast-dev</span>
