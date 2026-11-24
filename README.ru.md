@@ -30,7 +30,9 @@
 
 Кнопки сразу скачивают `.dmg` последней версии — искать в «Releases» не нужно.
 
-<table>
+<div align="center">
+
+<table align="center">
   <tr>
     <th align="center" colspan="2">🖥 Приложения</th>
   </tr>
@@ -74,6 +76,8 @@
     </td>
   </tr>
 </table>
+
+</div>
 
 **Системы:** Mac на Apple Silicon с macOS 15 Sequoia или новее; iPad — iPadOS 18 или новее. Плагинам нужна MindNotes 3.0.0 или новее.
 **Обновления:** после установки MindNotes сама находит и ставит новые версии приложения и плагинов.

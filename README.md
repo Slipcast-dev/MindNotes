@@ -30,7 +30,9 @@
 
 One click downloads the latest `.dmg`; the buttons always point to the newest version.
 
-<table>
+<div align="center">
+
+<table align="center">
   <tr>
     <th align="center" colspan="2">🖥 Applications</th>
   </tr>
@@ -74,6 +76,8 @@ One click downloads the latest `.dmg`; the buttons always point to the newest ve
     </td>
   </tr>
 </table>
+
+</div>
 
 **Requirements:** a Mac with Apple silicon and macOS 15 Sequoia or later; iPad — iPadOS 18 or later. Plugins need MindNotes 3.0.0 or later.
 **Updates:** once installed, MindNotes finds and installs new versions of the app and its plugins by itself.
