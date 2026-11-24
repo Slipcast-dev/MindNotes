@@ -161,35 +161,9 @@ h1 { font-size:clamp(3.1rem,6.3vw,6rem); line-height:.99; letter-spacing:-.076em
 }
 .workspace h2 { margin:0; max-width:20ch; font-size:clamp(1.7rem,3.3vw,2.8rem); line-height:1.1; letter-spacing:-.045em }
 .workspace-copy p { max-width:44ch; margin:14px 0 0; color:var(--muted); line-height:1.55 }
-.workspace-example { min-width:0; margin:0; font-size:.875rem }
-.workspace-example figcaption { margin-bottom:8px; color:var(--muted) }
-.workspace-window {
-  display:grid;
-  grid-template-columns:minmax(0,1fr) minmax(0,2.3fr);
-  overflow:hidden;
-  border:1px solid var(--line);
-  border-radius:10px;
-}
-.workspace-sidebar { padding:15px 10px; background:#f7f7f7; border-right:1px solid var(--line) }
-.workspace-sidebar > span { display:block; padding:0 6px; color:var(--muted); font-size:.8rem }
-.workspace-sidebar ul { list-style:none; margin:10px 0 0; padding:0 }
-.workspace-sidebar li { padding:4px 6px; overflow-wrap:anywhere }
-.workspace-selected { border-radius:5px; background:#eaeaea; font-weight:650 }
-.workspace-page { min-width:0; padding:clamp(12px,2.3vw,25px) }
-.workspace-page h3 { margin:0; font-size:clamp(1.15rem,2.1vw,1.5rem); letter-spacing:-.025em }
-.workspace-linked { margin:6px 0 14px; color:var(--muted) }
-.workspace-page table { width:100%; border-collapse:collapse; text-align:left }
-.workspace-page caption { padding-bottom:4px; text-align:left; font-weight:650 }
-.workspace-page th,.workspace-page td { padding:6px 4px; border-bottom:1px solid var(--line); vertical-align:top }
-.workspace-page th { color:var(--muted); font-size:.8rem }
-.workspace-status { display:inline-block; padding:2px 7px; border-radius:6px; background:#f1f1f1; font-size:.78rem }
-
+.workspace-art { min-width:0; margin:0 }
+.workspace-art img { display:block; width:100%; height:auto }
 @media (max-width:720px) {
   .workspace { grid-template-columns:1fr }
-}
-@media (max-width:420px) {
-  .workspace-window { grid-template-columns:1fr }
-  .workspace-sidebar { border-right:0; border-bottom:1px solid var(--line); padding:8px 10px }
-  .workspace-sidebar > span { display:none }
-  .workspace-sidebar ul { display:flex; flex-wrap:wrap; gap:3px; margin:0 }
+  .workspace-art { width:min(100%,560px); margin-inline:auto }
 }
