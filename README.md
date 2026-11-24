@@ -32,12 +32,10 @@ One click downloads the latest `.dmg`; the buttons always point to the newest ve
 
 <table>
   <tr>
-    <th align="center">🖥 Application</th>
-    <th align="center">📱 iPad</th>
-    <th align="center" colspan="2">🧩 Plugins <sub>(need the MindNotes app)</sub></th>
+    <th align="center" colspan="2">🖥 Applications</th>
   </tr>
   <tr>
-    <td align="center" width="25%" valign="top">
+    <td align="center" width="50%" valign="top">
       <img src=".github/assets/icon-app.png" width="72" alt=""><br>
       <b>MindNotes</b><br>
       <sub>The app itself — start here</sub><br><br>
@@ -45,7 +43,7 @@ One click downloads the latest `.dmg`; the buttons always point to the newest ve
       <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=downloads&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fapp-downloads.json" alt="Downloads"><br><br>
       <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/v3.4.0/MindNotes-3.4.0.dmg"><!--dl:app--><img src=".github/assets/download-app.svg" alt="Download MindNotes" height="48"></a>
     </td>
-    <td align="center" width="25%" valign="top">
+    <td align="center" width="50%" valign="top">
       <img src=".github/assets/icon-app.png" width="72" alt=""><br>
       <b>MindNotes for iPad</b><br>
       <sub>Apple Pencil, syncs with the Mac</sub><br><br>
@@ -53,7 +51,12 @@ One click downloads the latest `.dmg`; the buttons always point to the newest ve
       <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=downloads&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fipad-downloads.json" alt="Downloads"><br><br>
       <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/ipad-v3.4.0/MindNotes-iPad-3.4.0.ipa"><!--dl:ipad--><img src=".github/assets/download-ipad.svg" alt="Download MindNotes for iPad" height="48"></a>
     </td>
-    <td align="center" width="25%" valign="top">
+  </tr>
+  <tr>
+    <th align="center" colspan="2">🧩 Plugins <sub>(need MindNotes for Mac)</sub></th>
+  </tr>
+  <tr>
+    <td align="center" width="50%" valign="top">
       <img src=".github/assets/icon-webclipper.svg" width="72" alt=""><br>
       <b>Web Clipper</b><br>
       <sub>Save pages from Chrome and Safari</sub><br><br>
@@ -61,7 +64,7 @@ One click downloads the latest `.dmg`; the buttons always point to the newest ve
       <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=downloads&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fwebclipper-downloads.json" alt="Downloads"><br><br>
       <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/webclipper-v3.4.0/MindNotes-Web-Clipper-3.4.0.dmg"><!--dl:webclipper--><img src=".github/assets/download-webclipper.svg" alt="Download Web Clipper" height="48"></a>
     </td>
-    <td align="center" width="25%" valign="top">
+    <td align="center" width="50%" valign="top">
       <img src=".github/assets/icon-github.png" width="72" alt=""><br>
       <b>GitHub for MindNotes</b><br>
       <sub>Sync a section with a GitHub repo</sub><br><br>
