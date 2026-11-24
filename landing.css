@@ -44,6 +44,8 @@ h1 { font-size:clamp(3.1rem,6.3vw,6rem); line-height:.99; letter-spacing:-.076em
 .art { display:block; width:100%; height:auto }
 
 .footer { border-top:1px solid var(--line); gap:18px 24px; padding:22px 0 30px; color:var(--muted); flex-wrap:wrap; font-size:.9rem }
+.footer-github { display:inline-flex; align-items:center; gap:6px }
+.footer-github svg { flex:none }
 @media (max-width: 850px) {
   .top { flex-wrap:wrap; padding-block:14px; gap:10px }
   .top nav { gap:10px 17px }
@@ -176,7 +178,7 @@ h1 { font-size:clamp(3.1rem,6.3vw,6rem); line-height:.99; letter-spacing:-.076em
   grid-template-columns:repeat(4,minmax(0,1fr));
   gap:var(--paper-gap);
   margin:0;
-  padding:clamp(18px,2.5vw,24px) 2px clamp(24px,3vw,30px);
+  padding:clamp(28px,4vw,44px) 2px clamp(36px,5vw,54px);
   list-style:none;
 }
 .feature-slip {
