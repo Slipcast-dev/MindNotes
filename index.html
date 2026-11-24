@@ -53,9 +53,9 @@
     <div class="workspace-copy">
       <h2 id="workspace-title" data-ink-reveal>One thought catches on another</h2>
       <p data-ink-reveal>An idea jotted down in a hurry finds its match in an old note. A thread runs between them, and two stray thoughts begin to take the shape of a project.</p>
-      <div class="thought-thread" aria-hidden="true">
+      <div class="thought-thread" data-ink-reveal aria-hidden="true">
         <svg viewBox="0 0 820 120" preserveAspectRatio="none" focusable="false">
-          <path d="M714 4 C660 13 674 46 607 53 S520 29 520 51 C520 68 574 57 555 41 C525 13 470 83 410 113"/>
+          <path class="thread-stroke" pathLength="1" d="M714 4 C660 13 674 46 607 53 S520 29 520 51 C520 68 574 57 555 41 C525 13 470 83 410 113"/>
           <path d="M702 13 C645 26 653 63 590 67 S493 55 420 109" class="thread-echo"/>
           <circle cx="714" cy="4" r="2.4"/>
         </svg>
@@ -69,6 +69,12 @@
     <img data-ink-reveal src="assets/paper-crane.webp" width="680" height="453" loading="lazy" decoding="async" alt="">
     <figcaption data-ink-reveal>Sometimes your next idea is hiding in a note you wrote a month ago. Link it to what you’re working on today and see where that old thought takes you.</figcaption>
   </figure>
+  <div class="scene-bridge" data-ink-reveal aria-hidden="true">
+    <svg viewBox="0 0 360 56" focusable="false">
+      <path class="thread-stroke" pathLength="1" d="M7 39 C41 39 55 13 94 15 C136 18 157 49 184 39 C207 31 203 13 184 14 C166 15 163 33 187 39 C235 51 259 8 351 17"/>
+      <path class="thread-echo" d="M44 38 C95 11 133 40 183 45 C239 50 275 18 319 20"/>
+    </svg>
+  </div>
   <section class="lamplight" aria-labelledby="lamplight-title">
     <div data-ink-reveal>
       <h2 id="lamplight-title">Give the thought a little light</h2>
