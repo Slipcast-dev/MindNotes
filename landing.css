@@ -293,3 +293,12 @@ img.ink-revealing,.workspace-art.ink-revealing { animation-duration:1.2s }
 @media (prefers-reduced-motion:reduce) {
   .ink-revealing :is(.thread-stroke,.thread-echo,circle) { animation:none }
 }
+
+.return-to-top { display:flex; justify-content:center; margin:0 0 clamp(28px,5vw,54px) }
+.return-to-top a { display:inline-flex; align-items:center; gap:7px; min-height:44px; padding:6px 13px; border:1px solid var(--line); border-radius:10px 10px 12px 7px; color:var(--ink); font-size:.82rem; font-weight:600; text-decoration:none }
+.return-to-top a:hover { border-color:#999; background:#f6f6f6 }
+.return-to-top svg { width:20px; height:22px; overflow:visible }
+@media (prefers-reduced-motion:no-preference) {
+  .return-to-top svg { transition:transform .22s ease }
+  .return-to-top a:is(:hover,:focus-visible) svg { transform:translateY(-2px) }
+}
