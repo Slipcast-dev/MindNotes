@@ -24,7 +24,7 @@
   &nbsp;
   <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/ipad-v3.6.0/MindNotes-iPad-3.6.0.ipa"><!--dl:ipad--><img src=".github/assets/download-ipad-ru.svg" alt="Скачать MindNotes для iPad" height="56"></a>
   &nbsp;
-  <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/iphone-v3.5.0/MindNotes-iPhone-3.5.0.ipa"><!--dl:iphone--><img src=".github/assets/download-iphone-ru.svg" alt="Скачать MindNotes для iPhone" height="56"></a>
+  <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/iphone-v3.6.0/MindNotes-iPhone-3.6.0.ipa"><!--dl:iphone--><img src=".github/assets/download-iphone-ru.svg" alt="Скачать MindNotes для iPhone" height="56"></a>
 </p>
 
 ---
@@ -64,7 +64,7 @@
       <sub>Виджеты на экране блокировки, вместе с Mac и iPad</sub><br><br>
       <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fiphone-version.json" alt="Version">
       <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=%D1%81%D0%BA%D0%B0%D1%87%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fiphone-downloads.json" alt="Downloads"><br><br>
-      <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/iphone-v3.5.0/MindNotes-iPhone-3.5.0.ipa"><!--dl:iphone--><img src=".github/assets/download-iphone-ru.svg" alt="Скачать MindNotes для iPhone" height="48"></a>
+      <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/iphone-v3.6.0/MindNotes-iPhone-3.6.0.ipa"><!--dl:iphone--><img src=".github/assets/download-iphone-ru.svg" alt="Скачать MindNotes для iPhone" height="48"></a>
     </td>
   </tr>
   <tr>
