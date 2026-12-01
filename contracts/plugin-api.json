@@ -29,6 +29,11 @@
       "installerBundleID": "local.personal.MindNotes.WebClipper",
       "updates": "webclipper-v",
       "repository": "Slipcast-dev/MindNotes"
+    },
+    "mindnotes.github": {
+      "installerBundleID": "local.personal.MindNotes.GitHub",
+      "updates": "github-v",
+      "repository": "Slipcast-dev/MindNotes"
     }
   }
 }
