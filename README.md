@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/v3.6.0/MindNotes-3.6.0.dmg"><!--dl:app--><img src=".github/assets/download-app.svg" alt="Download MindNotes for Mac" height="56"></a>
+  <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/v3.6.1/MindNotes-3.6.1.dmg"><!--dl:app--><img src=".github/assets/download-app.svg" alt="Download MindNotes for Mac" height="56"></a>
   &nbsp;
   <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/ipad-v3.6.0/MindNotes-iPad-3.6.0.ipa"><!--dl:ipad--><img src=".github/assets/download-ipad.svg" alt="Download MindNotes for iPad" height="56"></a>
   &nbsp;
@@ -46,7 +46,7 @@ One click downloads the latest `.dmg`; the buttons always point to the newest ve
       <sub>The app itself — start here</sub><br><br>
       <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=version&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fapp-version.json" alt="Version">
       <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=downloads&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fapp-downloads.json" alt="Downloads"><br><br>
-      <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/v3.6.0/MindNotes-3.6.0.dmg"><!--dl:app--><img src=".github/assets/download-app.svg" alt="Download MindNotes" height="48"></a>
+      <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/v3.6.1/MindNotes-3.6.1.dmg"><!--dl:app--><img src=".github/assets/download-app.svg" alt="Download MindNotes" height="48"></a>
     </td>
     <td align="center" width="50%" valign="top">
       <img src=".github/assets/icon-app.png" width="72" alt=""><br>
@@ -85,7 +85,7 @@ One click downloads the latest `.dmg`; the buttons always point to the newest ve
       <sub>Sync a section with a GitHub repo</sub><br><br>
       <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=version&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fgithub-version.json" alt="Version">
       <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=downloads&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fgithub-downloads.json" alt="Downloads"><br><br>
-      <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/github-v3.6.0/MindNotes-GitHub-3.6.0.dmg"><!--dl:github--><img src=".github/assets/download-github.svg" alt="Download GitHub for MindNotes" height="48"></a>
+      <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/github-v3.6.1/MindNotes-GitHub-3.6.1.dmg"><!--dl:github--><img src=".github/assets/download-github.svg" alt="Download GitHub for MindNotes" height="48"></a>
     </td>
   </tr>
 </table>
