@@ -31,7 +31,7 @@
 
 ## ⬇️ Скачать
 
-Кнопки сразу скачивают `.dmg` последней версии — искать в «Releases» не нужно.
+Скачайте актуальное приложение Mac или плагин в формате `.dmg`, либо приложение для iPad или iPhone в формате `.ipa`.
 
 <div align="center">
 
@@ -92,8 +92,8 @@
 
 </div>
 
-**Системы:** Mac на Apple Silicon с macOS 15 Sequoia или новее; iPad — iPadOS 18 или новее; iPhone — iOS 26 или новее (iPhone 12 и новее, SE 3). Плагинам нужна MindNotes 3.0.0 или новее.
-**Обновления:** после установки MindNotes сама находит и ставит новые версии приложения и плагинов.
+**Системные требования.** Mac на Apple Silicon с macOS 15 Sequoia или новее. Для iPad нужна iPadOS 18 или новее. Для iPhone нужна iOS 26 или новее на iPhone 12 и новее либо iPhone SE третьего поколения. Текущая версия MindNotes для Mac поддерживает оба плагина и синхронизацию всего пространства через GitHub.
+**Обновления.** MindNotes для Mac проверяет обновления приложения и плагинов. На iPad и iPhone установите новый IPA тем же способом подписи.
 Прошлые версии и описания изменений — на странице [Releases](https://github.com/Slipcast-dev/MindNotes/releases)
 (приложение — `v…`, iPad — `ipad-v…`, iPhone — `iphone-v…`, Web Clipper — `webclipper-v…`, GitHub — `github-v…`).
 
@@ -134,8 +134,8 @@
 Блочный редактор, базы данных, шаблоны, календарь, Notes AI, темы и виджеты — как на Mac.
 
 **Установка:** MindNotes для iPad нет в App Store. Скачайте `MindNotes-iPad-<версия>.ipa` и установите его со своим
-Apple ID через [Sideloadly](https://sideloadly.io) или [AltStore](https://altstore.io) или соберите из исходников.
-Пошаговая инструкция и исходный код: **[Slipcast-dev/MindNotes-iPad](https://github.com/Slipcast-dev/MindNotes-iPad)**.
+Apple ID через [Sideloadly](https://sideloadly.io) или [AltStore](https://altstore.io).
+См. [инструкцию по установке](#установка-на-ipad-или-iphone).
 
 ---
 
@@ -146,10 +146,18 @@ Apple ID через [Sideloadly](https://sideloadly.io) или [AltStore](https:
 «Новая страница» в **Пункте управления**. Открывает ту же папку пространства, что Mac и iPad (держите её в iCloud Drive).
 
 **Установка:** MindNotes для iPhone нет в App Store. Скачайте `MindNotes-iPhone-<версия>.ipa` и установите его со своим
-Apple ID через [Sideloadly](https://sideloadly.io) или [AltStore](https://altstore.io) либо соберите из исходников.
-Пошаговая инструкция и исходный код: **[Slipcast-dev/MindNotes-iPhone](https://github.com/Slipcast-dev/MindNotes-iPhone)**.
+Apple ID через [Sideloadly](https://sideloadly.io) или [AltStore](https://altstore.io).
+См. [инструкцию по установке](#установка-на-ipad-или-iphone).
 
 ---
+
+## Установка на iPad или iPhone
+
+1. Скачайте IPA для своего устройства с помощью кнопки выше.
+2. В Sideloadly на Mac или Windows подключите устройство, подтвердите доверие, выберите IPA и подпишите его своим Apple ID. IPA также можно открыть в AltStore.
+3. Если система попросит, включите «Режим разработчика» в «Настройки» → «Конфиденциальность и безопасность». Доверие к подписи подтверждается в «Настройки» → «Основные» → «VPN и управление устройством».
+
+При бесплатном Apple ID подпись действует семь дней. Переустановите приложение или обновите подпись тем же способом.
 
 ## 🧩 Плагины
 

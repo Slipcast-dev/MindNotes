@@ -31,7 +31,7 @@
 
 ## ⬇️ Download
 
-One click downloads the latest `.dmg`; the buttons always point to the newest version.
+Download the current Mac app or a plugin as a `.dmg`, or the iPad or iPhone app as an `.ipa`.
 
 <div align="center">
 
@@ -92,8 +92,8 @@ One click downloads the latest `.dmg`; the buttons always point to the newest ve
 
 </div>
 
-**Requirements:** a Mac with Apple silicon and macOS 15 Sequoia or later; iPad — iPadOS 18 or later; iPhone — iOS 26 or later (iPhone 12 and later, SE 3). Plugins need MindNotes 3.0.0 or later.
-**Updates:** once installed, MindNotes finds and installs new versions of the app and its plugins by itself.
+**Requirements.** Mac with Apple silicon and macOS 15 Sequoia or later. iPad requires iPadOS 18 or later. iPhone requires iOS 26 or later on iPhone 12 and later or iPhone SE (3rd generation). The current Mac app supports both plugins, including whole-workspace sync in GitHub for MindNotes.
+**Updates.** The Mac app checks for app and plugin updates. On iPad and iPhone, install the newer IPA using the same signing method.
 Older versions and release notes are on the [Releases](https://github.com/Slipcast-dev/MindNotes/releases) page
 (app — `v…`, iPad — `ipad-v…`, iPhone — `iphone-v…`, Web Clipper — `webclipper-v…`, GitHub — `github-v…`).
 
@@ -134,8 +134,8 @@ handwriting. It opens the same workspace folder as the Mac (keep it in iCloud Dr
 Block editor, databases, templates, calendar, Notes AI, themes and widgets — like on the Mac.
 
 **Install:** MindNotes for iPad is not in the App Store. Download `MindNotes-iPad-<version>.ipa` and install it with your
-own Apple ID through [Sideloadly](https://sideloadly.io) or [AltStore](https://altstore.io), or build it from source.
-Step-by-step guide and source code: **[Slipcast-dev/MindNotes-iPad](https://github.com/Slipcast-dev/MindNotes-iPad)**.
+own Apple ID through [Sideloadly](https://sideloadly.io) or [AltStore](https://altstore.io).
+Follow the [installation steps](#install-on-ipad-or-iphone).
 
 ---
 
@@ -147,10 +147,18 @@ the **Lock Screen**, and a New page button in **Control Center**. It opens the s
 (keep it in iCloud Drive).
 
 **Install:** MindNotes for iPhone is not in the App Store. Download `MindNotes-iPhone-<version>.ipa` and install it with
-your own Apple ID through [Sideloadly](https://sideloadly.io) or [AltStore](https://altstore.io), or build it from source.
-Step-by-step guide and source code: **[Slipcast-dev/MindNotes-iPhone](https://github.com/Slipcast-dev/MindNotes-iPhone)**.
+your own Apple ID through [Sideloadly](https://sideloadly.io) or [AltStore](https://altstore.io).
+Follow the [installation steps](#install-on-ipad-or-iphone).
 
 ---
+
+## Install on iPad or iPhone
+
+1. Download the IPA for your device using the buttons above.
+2. In Sideloadly on Mac or Windows, connect and trust the device, select the IPA and sign it with your Apple ID. You can also open the IPA in AltStore.
+3. Enable Developer Mode in **Settings → Privacy & Security** if prompted. To trust your signature, open **Settings → General → VPN & Device Management**.
+
+With a free Apple ID the signature lasts seven days. Reinstall or refresh it using the same signing method.
 
 ## 🧩 Plugins
 
