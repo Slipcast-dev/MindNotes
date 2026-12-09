@@ -90,7 +90,7 @@
   </tr>
   <tr>
     <td align="center" colspan="2" valign="top">
-      <img src=".github/assets/icon-app.png" width="72" alt=""><br>
+      <img src=".github/assets/icon-agents.png" width="72" alt=""><br>
       <b>MindNotes Agents</b><br>
       <sub>ИИ-агенты Mac (Claude Code, Codex, Antigravity, Claude Desktop) через MCP</sub><br><br>
       <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fagents-version.json" alt="Версия">
@@ -190,7 +190,7 @@ Apple ID через [Sideloadly](https://sideloadly.io) или [AltStore](https:
 
 Откройте установщик из `.dmg`: он добавит плагин в MindNotes, а та покажет разрешения для подтверждения.
 
-### <img src=".github/assets/icon-app.png" width="28" align="top" alt=""> MindNotes Agents
+### <img src=".github/assets/icon-agents.png" width="28" align="top" alt=""> MindNotes Agents
 
 Даёт ИИ-агентам на этом Mac — Claude Code, Codex, Antigravity и Claude Desktop — доступ к MindNotes через MCP: они читают
 и ищут страницы, работают с базами, тегами, комментариями и Календарём, а с разрешения в MindNotes создают и правят страницы.

@@ -90,7 +90,7 @@ Download the current Mac app or a plugin as a `.dmg`, or the iPad or iPhone app 
   </tr>
   <tr>
     <td align="center" colspan="2" valign="top">
-      <img src=".github/assets/icon-app.png" width="72" alt=""><br>
+      <img src=".github/assets/icon-agents.png" width="72" alt=""><br>
       <b>MindNotes Agents</b><br>
       <sub>AI agents on your Mac (Claude Code, Codex, Antigravity, Claude Desktop) over MCP</sub><br><br>
       <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=version&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fagents-version.json" alt="Version">
@@ -191,7 +191,7 @@ Images, tables and other blocks are never changed from GitHub; password-locked p
 
 Open the installer from the `.dmg`: it adds the plugin to MindNotes, which shows the permissions to confirm.
 
-### <img src=".github/assets/icon-app.png" width="28" align="top" alt=""> MindNotes Agents
+### <img src=".github/assets/icon-agents.png" width="28" align="top" alt=""> MindNotes Agents
 
 Gives AI agents on this Mac — Claude Code, Codex, Antigravity and Claude Desktop — access to MindNotes over MCP: they read
 and search pages, work with databases, tags, comments and Calendar, and, if allowed in MindNotes, create and edit pages.
