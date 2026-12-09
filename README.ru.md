@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/v3.6.1/MindNotes-3.6.1.dmg"><!--dl:app--><img src=".github/assets/download-app-ru.svg" alt="Скачать MindNotes для Mac" height="56"></a>
+  <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/v4.0.0/MindNotes-4.0.0.dmg"><!--dl:app--><img src=".github/assets/download-app-ru.svg" alt="Скачать MindNotes для Mac" height="56"></a>
   &nbsp;
   <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/ipad-v4.0.0/MindNotes-iPad-4.0.0.ipa"><!--dl:ipad--><img src=".github/assets/download-ipad-ru.svg" alt="Скачать MindNotes для iPad" height="56"></a>
   &nbsp;
@@ -46,7 +46,7 @@
       <sub>Само приложение — начните с него</sub><br><br>
       <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fapp-version.json" alt="Версия">
       <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=%D1%81%D0%BA%D0%B0%D1%87%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fapp-downloads.json" alt="Скачивания"><br><br>
-      <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/v3.6.1/MindNotes-3.6.1.dmg"><!--dl:app--><img src=".github/assets/download-app-ru.svg" alt="Скачать MindNotes" height="48"></a>
+      <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/v4.0.0/MindNotes-4.0.0.dmg"><!--dl:app--><img src=".github/assets/download-app-ru.svg" alt="Скачать MindNotes" height="48"></a>
     </td>
     <td align="center" width="50%" valign="top">
       <img src=".github/assets/icon-app.png" width="72" alt=""><br>
