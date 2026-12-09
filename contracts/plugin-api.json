@@ -49,6 +49,11 @@
       "installerBundleID": "local.personal.MindNotes.GitHub",
       "updates": "github-v",
       "repository": "Slipcast-dev/MindNotes"
+    },
+    "mindnotes.agents": {
+      "installerBundleID": "local.personal.MindNotes.Agents",
+      "updates": "agents-v",
+      "repository": "Slipcast-dev/MindNotes"
     }
   }
 }

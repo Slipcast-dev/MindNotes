@@ -88,14 +88,24 @@ Download the current Mac app or a plugin as a `.dmg`, or the iPad or iPhone app 
       <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/github-v4.0.0/MindNotes-GitHub-4.0.0.dmg"><!--dl:github--><img src=".github/assets/download-github.svg" alt="Download GitHub for MindNotes" height="48"></a>
     </td>
   </tr>
+  <tr>
+    <td align="center" colspan="2" valign="top">
+      <img src=".github/assets/icon-app.png" width="72" alt=""><br>
+      <b>MindNotes Agents</b><br>
+      <sub>AI agents on your Mac (Claude Code, Codex, Antigravity, Claude Desktop) over MCP</sub><br><br>
+      <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=version&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fagents-version.json" alt="Version">
+      <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=downloads&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fagents-downloads.json" alt="Downloads"><br><br>
+      <a href="https://github.com/Slipcast-dev/MindNotes/releases"><!--dl:agents--><img src=".github/assets/download-agents.svg" alt="Download Agents plugin" height="48"></a>
+    </td>
+  </tr>
 </table>
 
 </div>
 
-**Requirements.** Mac with Apple silicon and macOS 15 Sequoia or later. iPad requires iPadOS 18 or later. iPhone requires iOS 26 or later on iPhone 12 and later or iPhone SE (3rd generation). The current Mac app supports both plugins, including whole-workspace sync in GitHub for MindNotes.
+**Requirements.** Mac with Apple silicon and macOS 15 Sequoia or later. iPad requires iPadOS 18 or later. iPhone requires iOS 26 or later on iPhone 12 and later or iPhone SE (3rd generation). The current Mac app supports all three plugins, including whole-workspace sync in GitHub for MindNotes.
 **Updates.** The Mac app checks for app and plugin updates. On iPad and iPhone, install the newer IPA using the same signing method.
 Older versions and release notes are on the [Releases](https://github.com/Slipcast-dev/MindNotes/releases) page
-(app — `v…`, iPad — `ipad-v…`, iPhone — `iphone-v…`, Web Clipper — `webclipper-v…`, GitHub — `github-v…`).
+(app — `v…`, iPad — `ipad-v…`, iPhone — `iphone-v…`, Web Clipper — `webclipper-v…`, GitHub — `github-v…`, Agents — `agents-v…`).
 
 ---
 
@@ -180,6 +190,16 @@ pages go to GitHub as Markdown in **one commit** per sync, and text edits made o
 Images, tables and other blocks are never changed from GitHub; password-locked pages are never sent.
 
 Open the installer from the `.dmg`: it adds the plugin to MindNotes, which shows the permissions to confirm.
+
+### <img src=".github/assets/icon-app.png" width="28" align="top" alt=""> MindNotes Agents
+
+Gives AI agents on this Mac — Claude Code, Codex, Antigravity and Claude Desktop — access to MindNotes over MCP: they read
+and search pages, work with databases, tags, comments and Calendar, and, if allowed in MindNotes, create and edit pages.
+Works with an agent subscription or an API key. Password-locked pages are never visible.
+
+Usually there is nothing to download: in MindNotes open Settings → AI → Agents (MCP) and click Connect — MindNotes
+installs the plugin and adds it to the agents you choose. The release also has `MindNotes.mcpb` for Claude Desktop.
+[Source code](https://github.com/Slipcast-dev/MindNotes-Agents).
 
 ---
 

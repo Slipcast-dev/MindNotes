@@ -88,14 +88,24 @@
       <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/github-v4.0.0/MindNotes-GitHub-4.0.0.dmg"><!--dl:github--><img src=".github/assets/download-github-ru.svg" alt="Скачать GitHub для MindNotes" height="48"></a>
     </td>
   </tr>
+  <tr>
+    <td align="center" colspan="2" valign="top">
+      <img src=".github/assets/icon-app.png" width="72" alt=""><br>
+      <b>MindNotes Agents</b><br>
+      <sub>ИИ-агенты Mac (Claude Code, Codex, Antigravity, Claude Desktop) через MCP</sub><br><br>
+      <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fagents-version.json" alt="Версия">
+      <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=%D1%81%D0%BA%D0%B0%D1%87%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fagents-downloads.json" alt="Скачивания"><br><br>
+      <a href="https://github.com/Slipcast-dev/MindNotes/releases"><!--dl:agents--><img src=".github/assets/download-agents-ru.svg" alt="Скачать плагин Агенты" height="48"></a>
+    </td>
+  </tr>
 </table>
 
 </div>
 
-**Системные требования.** Mac на Apple Silicon с macOS 15 Sequoia или новее. Для iPad нужна iPadOS 18 или новее. Для iPhone нужна iOS 26 или новее на iPhone 12 и новее либо iPhone SE третьего поколения. Текущая версия MindNotes для Mac поддерживает оба плагина и синхронизацию всего пространства через GitHub.
+**Системные требования.** Mac на Apple Silicon с macOS 15 Sequoia или новее. Для iPad нужна iPadOS 18 или новее. Для iPhone нужна iOS 26 или новее на iPhone 12 и новее либо iPhone SE третьего поколения. Текущая версия MindNotes для Mac поддерживает все три плагина и синхронизацию всего пространства через GitHub.
 **Обновления.** MindNotes для Mac проверяет обновления приложения и плагинов. На iPad и iPhone установите новый IPA тем же способом подписи.
 Прошлые версии и описания изменений — на странице [Releases](https://github.com/Slipcast-dev/MindNotes/releases)
-(приложение — `v…`, iPad — `ipad-v…`, iPhone — `iphone-v…`, Web Clipper — `webclipper-v…`, GitHub — `github-v…`).
+(приложение — `v…`, iPad — `ipad-v…`, iPhone — `iphone-v…`, Web Clipper — `webclipper-v…`, GitHub — `github-v…`, Агенты — `agents-v…`).
 
 ---
 
@@ -179,6 +189,16 @@ Apple ID через [Sideloadly](https://sideloadly.io) или [AltStore](https:
 Картинки, таблицы и другие блоки с GitHub не меняются; закрытые паролем страницы никогда не отправляются.
 
 Откройте установщик из `.dmg`: он добавит плагин в MindNotes, а та покажет разрешения для подтверждения.
+
+### <img src=".github/assets/icon-app.png" width="28" align="top" alt=""> MindNotes Agents
+
+Даёт ИИ-агентам на этом Mac — Claude Code, Codex, Antigravity и Claude Desktop — доступ к MindNotes через MCP: они читают
+и ищут страницы, работают с базами, тегами, комментариями и Календарём, а с разрешения в MindNotes создают и правят страницы.
+Подходит и подписка агента, и ключ API. Закрытые паролем страницы не видны.
+
+Скачивать обычно не нужно: в MindNotes откройте «Настройки → ИИ → Агенты (MCP)» и нажмите «Подключить» — MindNotes сама
+поставит плагин и пропишет его в выбранных агентах. В выпуске также есть `MindNotes.mcpb` для Claude Desktop.
+[Исходный код](https://github.com/Slipcast-dev/MindNotes-Agents).
 
 ---
 
