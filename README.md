@@ -198,6 +198,7 @@ Gives AI agents on this Mac — Claude Code, Codex, Antigravity and Claude Deskt
 and search pages, work with databases, tags, comments and Calendar, and, if allowed in MindNotes, create and edit pages
 and keep the AI library, chats and memory.
 Works with an agent subscription or an API key. Password-locked pages are never visible.
+Type `@mindnotes` in a message to your agent to connect right away, for example `@mindnotes find my vacation note`.
 
 Usually there is nothing to download: in MindNotes open Settings → AI → Agents (MCP) and click Connect — MindNotes
 installs the plugin and adds it to the agents you choose. The release also has `MindNotes.mcpb` for Claude Desktop.
