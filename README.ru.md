@@ -20,11 +20,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/v4.0.0/MindNotes-4.0.0.dmg"><!--dl:app--><img src=".github/assets/download-app-ru.svg" alt="Скачать MindNotes для Mac" height="56"></a>
+  <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/v4.1.0/MindNotes-4.1.0.dmg"><!--dl:app--><img src=".github/assets/download-app-ru.svg" alt="Скачать MindNotes для Mac" height="56"></a>
   &nbsp;
-  <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/ipad-v4.0.0/MindNotes-iPad-4.0.0.ipa"><!--dl:ipad--><img src=".github/assets/download-ipad-ru.svg" alt="Скачать MindNotes для iPad" height="56"></a>
+  <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/ipad-v4.1.0/MindNotes-iPad-4.1.0.ipa"><!--dl:ipad--><img src=".github/assets/download-ipad-ru.svg" alt="Скачать MindNotes для iPad" height="56"></a>
   &nbsp;
-  <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/iphone-v4.0.0/MindNotes-iPhone-4.0.0.ipa"><!--dl:iphone--><img src=".github/assets/download-iphone-ru.svg" alt="Скачать MindNotes для iPhone" height="56"></a>
+  <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/iphone-v4.1.0/MindNotes-iPhone-4.1.0.ipa"><!--dl:iphone--><img src=".github/assets/download-iphone-ru.svg" alt="Скачать MindNotes для iPhone" height="56"></a>
 </p>
 
 ---
@@ -46,7 +46,7 @@
       <sub>Само приложение — начните с него</sub><br><br>
       <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fapp-version.json" alt="Версия">
       <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=%D1%81%D0%BA%D0%B0%D1%87%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fapp-downloads.json" alt="Скачивания"><br><br>
-      <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/v4.0.0/MindNotes-4.0.0.dmg"><!--dl:app--><img src=".github/assets/download-app-ru.svg" alt="Скачать MindNotes" height="48"></a>
+      <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/v4.1.0/MindNotes-4.1.0.dmg"><!--dl:app--><img src=".github/assets/download-app-ru.svg" alt="Скачать MindNotes" height="48"></a>
     </td>
     <td align="center" width="50%" valign="top">
       <img src=".github/assets/icon-app.png" width="72" alt=""><br>
@@ -54,7 +54,7 @@
       <sub>Apple Pencil, вместе с Mac</sub><br><br>
       <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fipad-version.json" alt="Version">
       <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=%D1%81%D0%BA%D0%B0%D1%87%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fipad-downloads.json" alt="Downloads"><br><br>
-      <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/ipad-v4.0.0/MindNotes-iPad-4.0.0.ipa"><!--dl:ipad--><img src=".github/assets/download-ipad-ru.svg" alt="Скачать MindNotes для iPad" height="48"></a>
+      <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/ipad-v4.1.0/MindNotes-iPad-4.1.0.ipa"><!--dl:ipad--><img src=".github/assets/download-ipad-ru.svg" alt="Скачать MindNotes для iPad" height="48"></a>
     </td>
   </tr>
   <tr>
@@ -64,7 +64,7 @@
       <sub>Виджеты на экране блокировки, вместе с Mac и iPad</sub><br><br>
       <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fiphone-version.json" alt="Version">
       <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=%D1%81%D0%BA%D0%B0%D1%87%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fiphone-downloads.json" alt="Downloads"><br><br>
-      <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/iphone-v4.0.0/MindNotes-iPhone-4.0.0.ipa"><!--dl:iphone--><img src=".github/assets/download-iphone-ru.svg" alt="Скачать MindNotes для iPhone" height="48"></a>
+      <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/iphone-v4.1.0/MindNotes-iPhone-4.1.0.ipa"><!--dl:iphone--><img src=".github/assets/download-iphone-ru.svg" alt="Скачать MindNotes для iPhone" height="48"></a>
     </td>
   </tr>
   <tr>
@@ -77,15 +77,15 @@
       <sub>Сохранение страниц из Chrome и Safari</sub><br><br>
       <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fwebclipper-version.json" alt="Версия">
       <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=%D1%81%D0%BA%D0%B0%D1%87%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fwebclipper-downloads.json" alt="Скачивания"><br><br>
-      <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/webclipper-v4.0.0/MindNotes-Web-Clipper-4.0.0.dmg"><!--dl:webclipper--><img src=".github/assets/download-webclipper-ru.svg" alt="Скачать Web Clipper" height="48"></a>
+      <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/webclipper-v4.1.0/MindNotes-Web-Clipper-4.1.0.dmg"><!--dl:webclipper--><img src=".github/assets/download-webclipper-ru.svg" alt="Скачать Web Clipper" height="48"></a>
     </td>
     <td align="center" width="50%" valign="top">
       <img src=".github/assets/icon-github.png" width="72" alt=""><br>
-      <b>GitHub для MindNotes</b><br>
+      <b>MindNotes GitHub</b><br>
       <sub>Синхронизация раздела с репозиторием</sub><br><br>
       <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fgithub-version.json" alt="Версия">
       <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=%D1%81%D0%BA%D0%B0%D1%87%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fgithub-downloads.json" alt="Скачивания"><br><br>
-      <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/github-v4.0.0/MindNotes-GitHub-4.0.0.dmg"><!--dl:github--><img src=".github/assets/download-github-ru.svg" alt="Скачать GitHub для MindNotes" height="48"></a>
+      <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/github-v4.1.0/MindNotes-GitHub-4.1.0.dmg"><!--dl:github--><img src=".github/assets/download-github-ru.svg" alt="Скачать MindNotes GitHub" height="48"></a>
     </td>
   </tr>
   <tr>
@@ -95,7 +95,7 @@
       <sub>ИИ-агенты Mac (Claude Code, Codex, Antigravity, Claude Desktop) через MCP</sub><br><br>
       <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fagents-version.json" alt="Версия">
       <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=%D1%81%D0%BA%D0%B0%D1%87%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fagents-downloads.json" alt="Скачивания"><br><br>
-      <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/agents-v1.0.0/MindNotes-Agents-1.0.0.dmg"><!--dl:agents--><img src=".github/assets/download-agents-ru.svg" alt="Скачать плагин Агенты" height="48"></a>
+      <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/agents-v4.1.0/MindNotes-Agents-4.1.0.dmg"><!--dl:agents--><img src=".github/assets/download-agents-ru.svg" alt="Скачать плагин Агенты" height="48"></a>
     </td>
   </tr>
 </table>
@@ -105,7 +105,7 @@
 **Системные требования.** Mac на Apple Silicon с macOS 15 Sequoia или новее. Для iPad нужна iPadOS 18 или новее. Для iPhone нужна iOS 26 или новее на iPhone 12 и новее либо iPhone SE третьего поколения. Текущая версия MindNotes для Mac поддерживает все три плагина и синхронизацию всего пространства через GitHub.
 **Обновления.** MindNotes для Mac проверяет обновления приложения и плагинов. На iPad и iPhone установите новый IPA тем же способом подписи.
 Прошлые версии и описания изменений — на странице [Releases](https://github.com/Slipcast-dev/MindNotes/releases)
-(приложение — `v…`, iPad — `ipad-v…`, iPhone — `iphone-v…`, Web Clipper — `webclipper-v…`, GitHub — `github-v…`, Агенты — `agents-v…`).
+(приложение — `v…`, iPad — `ipad-v…`, iPhone — `iphone-v…`, Web Clipper — `webclipper-v…`, MindNotes GitHub — `github-v…`, Агенты — `agents-v…`).
 
 ---
 
@@ -128,6 +128,7 @@
 - Пароль на страницу, запись, базу или папку (пароль, Touch ID или пароль Mac)
 - Вход по паролю или Touch ID при запуске
 - Обновления автоматически или вручную; расширения для своих тем и иконок приложения; настройки едут вместе с пространством на другие свои Mac
+- «ИИ-агенты»: библиотека промптов, скиллов, инструкций и субагентов, чаты и память ваших агентов; выгрузка в Claude Code и Codex, загрузка их файлов
 - Плагины с разрешениями, выпускаются отдельно (см. ниже)
 - Необязательный ИИ (выключен по умолчанию): «Спросить ИИ» над выделением, чат с агентом, который предлагает изменения до их применения, ответы по вашим данным — страницам, базам, комментариям и Календарю, с поиском по смыслу на этом Mac, отчёты за любой период («за час», «до обеда», «за неделю») по сделанному, созданному и изменённому, отбор страниц по тегам и датам, ИИ-свойства баз; Claude, OpenAI, OpenRouter, Gemini, DeepSeek, Mistral, xAI, Groq или локальная модель через Ollama и LM Studio
 
@@ -182,7 +183,7 @@ Apple ID через [Sideloadly](https://sideloadly.io) или [AltStore](https:
 Откройте **MindNotes Web Clipper.app** из `.dmg`: он добавит плагин в MindNotes и поставит расширение в браузеры,
 которые найдёт на этом Mac. Safari 18+, Chrome и браузеры на его основе (Arc, Brave, Edge, Vivaldi, Opera, Яндекс Браузер).
 
-### <img src=".github/assets/icon-github.png" width="28" align="top" alt=""> GitHub для MindNotes
+### <img src=".github/assets/icon-github.png" width="28" align="top" alt=""> MindNotes GitHub
 
 Синхронизирует раздел MindNotes (страницу с подстраницами или всё пространство) с папкой в вашем репозитории GitHub:
 страницы уходят на GitHub в Markdown **одним коммитом** за синхронизацию, а правки текста с GitHub возвращаются в текстовые блоки.
@@ -193,7 +194,8 @@ Apple ID через [Sideloadly](https://sideloadly.io) или [AltStore](https:
 ### <img src=".github/assets/icon-agents.png" width="28" align="top" alt=""> MindNotes Agents
 
 Даёт ИИ-агентам на этом Mac — Claude Code, Codex, Antigravity и Claude Desktop — доступ к MindNotes через MCP: они читают
-и ищут страницы, работают с базами, тегами, комментариями и Календарём, а с разрешения в MindNotes создают и правят страницы.
+и ищут страницы, работают с базами, тегами, комментариями и Календарём, а с разрешения в MindNotes создают и правят страницы
+и ведут ИИ-библиотеку, чаты и память.
 Подходит и подписка агента, и ключ API. Закрытые паролем страницы не видны.
 
 Скачивать обычно не нужно: в MindNotes откройте «Настройки → ИИ → Агенты (MCP)» и нажмите «Подключить» — MindNotes сама
@@ -210,6 +212,6 @@ Apple ID через [Sideloadly](https://sideloadly.io) или [AltStore](https:
 shasum -a 256 -c SHA256SUMS.txt --ignore-missing
 ```
 
-В этом репозитории только выпуски; исходный код закрыт.
+В этом репозитории только выпуски. Исходный код: [Mac](https://github.com/Slipcast-dev/MindNotes-Apple-Silicon), [iPad](https://github.com/Slipcast-dev/MindNotes-iPad), [iPhone](https://github.com/Slipcast-dev/MindNotes-iPhone), [MindNotes GitHub](https://github.com/Slipcast-dev/MindNotes-GitHub), [Web Clipper](https://github.com/Slipcast-dev/MindNotes-WebClipper), [MindNotes Agents](https://github.com/Slipcast-dev/MindNotes-Agents).
 
 © 2026 Slipcast-dev. Все права защищены, см. [LICENSE](LICENSE).
