@@ -128,7 +128,7 @@ Older versions and release notes are on the [Releases](https://github.com/Slipca
 - Password lock for a page, record, database or folder (password, Touch ID or Mac password)
 - Password or Touch ID at launch
 - Automatic or manual updates; extensions for custom themes and app icons; settings travel with the workspace to your other Macs
-- AI Agents: a library of prompts, skills, instructions and subagents, plus the chats and memory of your agents; export to Claude Code and Codex, import of their files
+- AI Agents: a library of prompts, skills, instructions, subagents and skill files, plus the chats and memory of your agents; fast text search and saving up to 50 items at once; export to Claude Code and Codex, import of their files
 - Plugins with permissions, released separately (see below)
 - Optional AI (off by default): Ask AI on a selection, chat with an agent that proposes changes before applying them, answers from your own data — pages, databases, comments and Calendar, with search by meaning on this Mac, reports for any period (“last hour”, “this morning”, “this week”) of what was done, created and edited, filtering pages by tags and dates, AI-filled database properties; Claude, OpenAI, OpenRouter, Gemini, DeepSeek, Mistral, xAI, Groq or a local model via Ollama or LM Studio
 
