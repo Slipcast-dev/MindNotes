@@ -95,7 +95,7 @@ Download the current Mac app or a plugin as a `.dmg`, or the iPad or iPhone app 
       <sub>AI agents on your Mac (Claude Code, Codex, Antigravity, Claude Desktop) over MCP</sub><br><br>
       <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=version&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fagents-version.json" alt="Version">
       <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=downloads&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fagents-downloads.json" alt="Downloads"><br><br>
-      <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/agents-v4.1.0/MindNotes-Agents-4.1.0.dmg"><!--dl:agents--><img src=".github/assets/download-agents.svg" alt="Download Agents plugin" height="48"></a>
+      <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/agents-v4.1.1/MindNotes-Agents-4.1.1.dmg"><!--dl:agents--><img src=".github/assets/download-agents.svg" alt="Download Agents plugin" height="48"></a>
     </td>
   </tr>
 </table>
