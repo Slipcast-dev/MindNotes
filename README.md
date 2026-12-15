@@ -85,7 +85,7 @@ Download the current Mac app or a plugin as a `.dmg`, or the iPad or iPhone app 
       <sub>Sync a section with a GitHub repo</sub><br><br>
       <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=version&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fgithub-version.json" alt="Version">
       <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=downloads&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fgithub-downloads.json" alt="Downloads"><br><br>
-      <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/github-v4.0.0/MindNotes-GitHub-4.0.0.dmg"><!--dl:github--><img src=".github/assets/download-github.svg" alt="Download MindNotes GitHub" height="48"></a>
+      <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/github-v4.1.0/MindNotes-GitHub-4.1.0.dmg"><!--dl:github--><img src=".github/assets/download-github.svg" alt="Download MindNotes GitHub" height="48"></a>
     </td>
   </tr>
   <tr>
