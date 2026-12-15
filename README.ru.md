@@ -200,7 +200,6 @@ Apple ID через [Sideloadly](https://sideloadly.io) или [AltStore](https:
 
 Скачивать обычно не нужно: в MindNotes откройте «Настройки → ИИ → Агенты (MCP)» и нажмите «Подключить» — MindNotes сама
 поставит плагин и пропишет его в выбранных агентах. В выпуске также есть `MindNotes.mcpb` для Claude Desktop.
-[Исходный код](https://github.com/Slipcast-dev/MindNotes-Agents).
 
 ---
 
@@ -212,6 +211,6 @@ Apple ID через [Sideloadly](https://sideloadly.io) или [AltStore](https:
 shasum -a 256 -c SHA256SUMS.txt --ignore-missing
 ```
 
-В этом репозитории только выпуски. Исходный код: [Mac](https://github.com/Slipcast-dev/MindNotes-Apple-Silicon), [iPad](https://github.com/Slipcast-dev/MindNotes-iPad), [iPhone](https://github.com/Slipcast-dev/MindNotes-iPhone), [MindNotes GitHub](https://github.com/Slipcast-dev/MindNotes-GitHub), [MindNotes Web Clipper](https://github.com/Slipcast-dev/MindNotes-WebClipper), [MindNotes Agents](https://github.com/Slipcast-dev/MindNotes-Agents).
+В этом репозитории только выпуски; исходный код закрыт.
 
 © 2026 Slipcast-dev. Все права защищены, см. [LICENSE](LICENSE).

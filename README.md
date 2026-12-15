@@ -201,7 +201,6 @@ Works with an agent subscription or an API key. Password-locked pages are never 
 
 Usually there is nothing to download: in MindNotes open Settings → AI → Agents (MCP) and click Connect — MindNotes
 installs the plugin and adds it to the agents you choose. The release also has `MindNotes.mcpb` for Claude Desktop.
-[Source code](https://github.com/Slipcast-dev/MindNotes-Agents).
 
 ---
 
@@ -213,6 +212,6 @@ Every release has `SHA256SUMS.txt`. In Terminal, in the folder with the download
 shasum -a 256 -c SHA256SUMS.txt --ignore-missing
 ```
 
-This repository holds releases only. Source code: [Mac](https://github.com/Slipcast-dev/MindNotes-Apple-Silicon), [iPad](https://github.com/Slipcast-dev/MindNotes-iPad), [iPhone](https://github.com/Slipcast-dev/MindNotes-iPhone), [MindNotes GitHub](https://github.com/Slipcast-dev/MindNotes-GitHub), [MindNotes Web Clipper](https://github.com/Slipcast-dev/MindNotes-WebClipper), [MindNotes Agents](https://github.com/Slipcast-dev/MindNotes-Agents).
+This repository holds releases only; the source code is private.
 
 © 2026 Slipcast-dev. All rights reserved, see [LICENSE](LICENSE).
