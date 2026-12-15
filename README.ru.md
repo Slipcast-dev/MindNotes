@@ -77,7 +77,7 @@
       <sub>Сохранение страниц из Chrome и Safari</sub><br><br>
       <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fwebclipper-version.json" alt="Версия">
       <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=%D1%81%D0%BA%D0%B0%D1%87%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fwebclipper-downloads.json" alt="Скачивания"><br><br>
-      <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/webclipper-v4.0.0/MindNotes-Web-Clipper-4.0.0.dmg"><!--dl:webclipper--><img src=".github/assets/download-webclipper-ru.svg" alt="Скачать Web Clipper" height="48"></a>
+      <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/webclipper-v4.1.0/MindNotes-Web-Clipper-4.1.0.dmg"><!--dl:webclipper--><img src=".github/assets/download-webclipper-ru.svg" alt="Скачать Web Clipper" height="48"></a>
     </td>
     <td align="center" width="50%" valign="top">
       <img src=".github/assets/icon-github.png" width="72" alt=""><br>
