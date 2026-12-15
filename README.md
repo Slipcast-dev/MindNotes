@@ -22,9 +22,9 @@
 <p align="center">
   <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/v4.1.0/MindNotes-4.1.0.dmg"><!--dl:app--><img src=".github/assets/download-app.svg" alt="Download MindNotes for Mac" height="56"></a>
   &nbsp;
-  <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/ipad-v4.1.0/MindNotes-iPad-4.1.0.ipa"><!--dl:ipad--><img src=".github/assets/download-ipad.svg" alt="Download MindNotes for iPad" height="56"></a>
+  <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/ipad-v4.0.0/MindNotes-iPad-4.0.0.ipa"><!--dl:ipad--><img src=".github/assets/download-ipad.svg" alt="Download MindNotes for iPad" height="56"></a>
   &nbsp;
-  <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/iphone-v4.1.0/MindNotes-iPhone-4.1.0.ipa"><!--dl:iphone--><img src=".github/assets/download-iphone.svg" alt="Download MindNotes for iPhone" height="56"></a>
+  <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/iphone-v4.0.0/MindNotes-iPhone-4.0.0.ipa"><!--dl:iphone--><img src=".github/assets/download-iphone.svg" alt="Download MindNotes for iPhone" height="56"></a>
 </p>
 
 ---
@@ -54,7 +54,7 @@ Download the current Mac app or a plugin as a `.dmg`, or the iPad or iPhone app 
       <sub>Apple Pencil, syncs with the Mac</sub><br><br>
       <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=version&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fipad-version.json" alt="Version">
       <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=downloads&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fipad-downloads.json" alt="Downloads"><br><br>
-      <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/ipad-v4.1.0/MindNotes-iPad-4.1.0.ipa"><!--dl:ipad--><img src=".github/assets/download-ipad.svg" alt="Download MindNotes for iPad" height="48"></a>
+      <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/ipad-v4.0.0/MindNotes-iPad-4.0.0.ipa"><!--dl:ipad--><img src=".github/assets/download-ipad.svg" alt="Download MindNotes for iPad" height="48"></a>
     </td>
   </tr>
   <tr>
@@ -64,7 +64,7 @@ Download the current Mac app or a plugin as a `.dmg`, or the iPad or iPhone app 
       <sub>Lock Screen widgets, syncs with Mac and iPad</sub><br><br>
       <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=version&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fiphone-version.json" alt="Version">
       <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=downloads&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fiphone-downloads.json" alt="Downloads"><br><br>
-      <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/iphone-v4.1.0/MindNotes-iPhone-4.1.0.ipa"><!--dl:iphone--><img src=".github/assets/download-iphone.svg" alt="Download MindNotes for iPhone" height="48"></a>
+      <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/iphone-v4.0.0/MindNotes-iPhone-4.0.0.ipa"><!--dl:iphone--><img src=".github/assets/download-iphone.svg" alt="Download MindNotes for iPhone" height="48"></a>
     </td>
   </tr>
   <tr>
@@ -77,7 +77,7 @@ Download the current Mac app or a plugin as a `.dmg`, or the iPad or iPhone app 
       <sub>Save pages from Chrome and Safari</sub><br><br>
       <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=version&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fwebclipper-version.json" alt="Version">
       <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=downloads&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fwebclipper-downloads.json" alt="Downloads"><br><br>
-      <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/webclipper-v4.1.0/MindNotes-Web-Clipper-4.1.0.dmg"><!--dl:webclipper--><img src=".github/assets/download-webclipper.svg" alt="Download Web Clipper" height="48"></a>
+      <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/webclipper-v4.0.0/MindNotes-Web-Clipper-4.0.0.dmg"><!--dl:webclipper--><img src=".github/assets/download-webclipper.svg" alt="Download Web Clipper" height="48"></a>
     </td>
     <td align="center" width="50%" valign="top">
       <img src=".github/assets/icon-github.png" width="72" alt=""><br>
@@ -85,7 +85,7 @@ Download the current Mac app or a plugin as a `.dmg`, or the iPad or iPhone app 
       <sub>Sync a section with a GitHub repo</sub><br><br>
       <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=version&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fgithub-version.json" alt="Version">
       <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=downloads&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fgithub-downloads.json" alt="Downloads"><br><br>
-      <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/github-v4.1.0/MindNotes-GitHub-4.1.0.dmg"><!--dl:github--><img src=".github/assets/download-github.svg" alt="Download MindNotes GitHub" height="48"></a>
+      <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/github-v4.0.0/MindNotes-GitHub-4.0.0.dmg"><!--dl:github--><img src=".github/assets/download-github.svg" alt="Download MindNotes GitHub" height="48"></a>
     </td>
   </tr>
   <tr>
@@ -95,7 +95,7 @@ Download the current Mac app or a plugin as a `.dmg`, or the iPad or iPhone app 
       <sub>AI agents on your Mac (Claude Code, Codex, Antigravity, Claude Desktop) over MCP</sub><br><br>
       <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=version&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fagents-version.json" alt="Version">
       <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=downloads&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fagents-downloads.json" alt="Downloads"><br><br>
-      <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/agents-v4.1.0/MindNotes-Agents-4.1.0.dmg"><!--dl:agents--><img src=".github/assets/download-agents.svg" alt="Download Agents plugin" height="48"></a>
+      <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/agents-v1.0.0/MindNotes-Agents-1.0.0.dmg"><!--dl:agents--><img src=".github/assets/download-agents.svg" alt="Download Agents plugin" height="48"></a>
     </td>
   </tr>
 </table>
