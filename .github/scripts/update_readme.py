@@ -6,7 +6,7 @@
 - Writes shields.io endpoint JSON files (<product>-version.json, <product>-downloads.json,
   total-downloads.json) into the directory given as the first argument.
 
-Products are told apart by tag prefix: app `v…`, iPad `ipad-v…`, iPhone `iphone-v…`, Web Clipper `webclipper-v…`, GitHub `github-v…`, Agents `agents-v…`.
+Products are told apart by tag prefix: app `v…`, iPad `ipad-v…`, iPhone `iphone-v…`, MindNotes Web Clipper `webclipper-v…`, GitHub `github-v…`, Agents `agents-v…`.
 Downloads count installer files only (.dmg, and .ipa for iPad and iPhone), summed over all releases of the product.
 """
 import json, os, pathlib, re, sys, urllib.request

@@ -73,11 +73,11 @@ Download the current Mac app or a plugin as a `.dmg`, or the iPad or iPhone app 
   <tr>
     <td align="center" width="50%" valign="top">
       <img src=".github/assets/icon-webclipper.svg" width="72" alt=""><br>
-      <b>Web Clipper</b><br>
+      <b>MindNotes Web Clipper</b><br>
       <sub>Save pages from Chrome and Safari</sub><br><br>
       <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=version&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fwebclipper-version.json" alt="Version">
       <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=downloads&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fwebclipper-downloads.json" alt="Downloads"><br><br>
-      <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/webclipper-v4.1.0/MindNotes-Web-Clipper-4.1.0.dmg"><!--dl:webclipper--><img src=".github/assets/download-webclipper.svg" alt="Download Web Clipper" height="48"></a>
+      <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/webclipper-v4.1.0/MindNotes-Web-Clipper-4.1.0.dmg"><!--dl:webclipper--><img src=".github/assets/download-webclipper.svg" alt="Download MindNotes Web Clipper" height="48"></a>
     </td>
     <td align="center" width="50%" valign="top">
       <img src=".github/assets/icon-github.png" width="72" alt=""><br>
@@ -105,7 +105,7 @@ Download the current Mac app or a plugin as a `.dmg`, or the iPad or iPhone app 
 **Requirements.** Mac with Apple silicon and macOS 15 Sequoia or later. iPad requires iPadOS 18 or later. iPhone requires iOS 26 or later on iPhone 12 and later or iPhone SE (3rd generation). The current Mac app supports all three plugins, including whole-workspace sync in MindNotes GitHub.
 **Updates.** The Mac app checks for app and plugin updates. On iPad and iPhone, install the newer IPA using the same signing method.
 Older versions and release notes are on the [Releases](https://github.com/Slipcast-dev/MindNotes/releases) page
-(app — `v…`, iPad — `ipad-v…`, iPhone — `iphone-v…`, Web Clipper — `webclipper-v…`, MindNotes GitHub — `github-v…`, Agents — `agents-v…`).
+(app — `v…`, iPad — `ipad-v…`, iPhone — `iphone-v…`, MindNotes Web Clipper — `webclipper-v…`, MindNotes GitHub — `github-v…`, Agents — `agents-v…`).
 
 ---
 
@@ -176,7 +176,7 @@ With a free Apple ID the signature lasts seven days. Reinstall or refresh it usi
 Plugins are separate downloads that add features to MindNotes. Each one asks for permissions when you install it,
 and MindNotes keeps it up to date afterwards.
 
-### <img src=".github/assets/icon-webclipper.svg" width="28" align="top" alt=""> Web Clipper
+### <img src=".github/assets/icon-webclipper.svg" width="28" align="top" alt=""> MindNotes Web Clipper
 
 Saves from Chrome and Safari to a new MindNotes page: the **article** without menus and ads, the **selection**,
 a **bookmark** card or a **screenshot** of the tab. Also from the right-click menu; `⌥⇧S` saves the article right away.
@@ -213,6 +213,6 @@ Every release has `SHA256SUMS.txt`. In Terminal, in the folder with the download
 shasum -a 256 -c SHA256SUMS.txt --ignore-missing
 ```
 
-This repository holds releases only. Source code: [Mac](https://github.com/Slipcast-dev/MindNotes-Apple-Silicon), [iPad](https://github.com/Slipcast-dev/MindNotes-iPad), [iPhone](https://github.com/Slipcast-dev/MindNotes-iPhone), [MindNotes GitHub](https://github.com/Slipcast-dev/MindNotes-GitHub), [Web Clipper](https://github.com/Slipcast-dev/MindNotes-WebClipper), [MindNotes Agents](https://github.com/Slipcast-dev/MindNotes-Agents).
+This repository holds releases only. Source code: [Mac](https://github.com/Slipcast-dev/MindNotes-Apple-Silicon), [iPad](https://github.com/Slipcast-dev/MindNotes-iPad), [iPhone](https://github.com/Slipcast-dev/MindNotes-iPhone), [MindNotes GitHub](https://github.com/Slipcast-dev/MindNotes-GitHub), [MindNotes Web Clipper](https://github.com/Slipcast-dev/MindNotes-WebClipper), [MindNotes Agents](https://github.com/Slipcast-dev/MindNotes-Agents).
 
 © 2026 Slipcast-dev. All rights reserved, see [LICENSE](LICENSE).

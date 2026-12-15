@@ -73,11 +73,11 @@
   <tr>
     <td align="center" width="50%" valign="top">
       <img src=".github/assets/icon-webclipper.svg" width="72" alt=""><br>
-      <b>Web Clipper</b><br>
+      <b>MindNotes Web Clipper</b><br>
       <sub>Сохранение страниц из Chrome и Safari</sub><br><br>
       <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fwebclipper-version.json" alt="Версия">
       <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=%D1%81%D0%BA%D0%B0%D1%87%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fwebclipper-downloads.json" alt="Скачивания"><br><br>
-      <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/webclipper-v4.1.0/MindNotes-Web-Clipper-4.1.0.dmg"><!--dl:webclipper--><img src=".github/assets/download-webclipper-ru.svg" alt="Скачать Web Clipper" height="48"></a>
+      <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/webclipper-v4.1.0/MindNotes-Web-Clipper-4.1.0.dmg"><!--dl:webclipper--><img src=".github/assets/download-webclipper-ru.svg" alt="Скачать MindNotes Web Clipper" height="48"></a>
     </td>
     <td align="center" width="50%" valign="top">
       <img src=".github/assets/icon-github.png" width="72" alt=""><br>
@@ -105,7 +105,7 @@
 **Системные требования.** Mac на Apple Silicon с macOS 15 Sequoia или новее. Для iPad нужна iPadOS 18 или новее. Для iPhone нужна iOS 26 или новее на iPhone 12 и новее либо iPhone SE третьего поколения. Текущая версия MindNotes для Mac поддерживает все три плагина и синхронизацию всего пространства через GitHub.
 **Обновления.** MindNotes для Mac проверяет обновления приложения и плагинов. На iPad и iPhone установите новый IPA тем же способом подписи.
 Прошлые версии и описания изменений — на странице [Releases](https://github.com/Slipcast-dev/MindNotes/releases)
-(приложение — `v…`, iPad — `ipad-v…`, iPhone — `iphone-v…`, Web Clipper — `webclipper-v…`, MindNotes GitHub — `github-v…`, Агенты — `agents-v…`).
+(приложение — `v…`, iPad — `ipad-v…`, iPhone — `iphone-v…`, MindNotes Web Clipper — `webclipper-v…`, MindNotes GitHub — `github-v…`, Агенты — `agents-v…`).
 
 ---
 
@@ -175,7 +175,7 @@ Apple ID через [Sideloadly](https://sideloadly.io) или [AltStore](https:
 Плагины скачиваются отдельно и добавляют MindNotes новые возможности. При установке каждый запрашивает разрешения,
 а дальше MindNotes сама его обновляет.
 
-### <img src=".github/assets/icon-webclipper.svg" width="28" align="top" alt=""> Web Clipper
+### <img src=".github/assets/icon-webclipper.svg" width="28" align="top" alt=""> MindNotes Web Clipper
 
 Сохраняет из Chrome и Safari в новую страницу MindNotes: **статью** без меню и рекламы, **выделение**,
 карточку-**закладку** или **скриншот** вкладки. Работает и через правый щелчок; `⌥⇧S` сохраняет статью сразу.
@@ -212,6 +212,6 @@ Apple ID через [Sideloadly](https://sideloadly.io) или [AltStore](https:
 shasum -a 256 -c SHA256SUMS.txt --ignore-missing
 ```
 
-В этом репозитории только выпуски. Исходный код: [Mac](https://github.com/Slipcast-dev/MindNotes-Apple-Silicon), [iPad](https://github.com/Slipcast-dev/MindNotes-iPad), [iPhone](https://github.com/Slipcast-dev/MindNotes-iPhone), [MindNotes GitHub](https://github.com/Slipcast-dev/MindNotes-GitHub), [Web Clipper](https://github.com/Slipcast-dev/MindNotes-WebClipper), [MindNotes Agents](https://github.com/Slipcast-dev/MindNotes-Agents).
+В этом репозитории только выпуски. Исходный код: [Mac](https://github.com/Slipcast-dev/MindNotes-Apple-Silicon), [iPad](https://github.com/Slipcast-dev/MindNotes-iPad), [iPhone](https://github.com/Slipcast-dev/MindNotes-iPhone), [MindNotes GitHub](https://github.com/Slipcast-dev/MindNotes-GitHub), [MindNotes Web Clipper](https://github.com/Slipcast-dev/MindNotes-WebClipper), [MindNotes Agents](https://github.com/Slipcast-dev/MindNotes-Agents).
 
 © 2026 Slipcast-dev. Все права защищены, см. [LICENSE](LICENSE).
