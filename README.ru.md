@@ -95,7 +95,7 @@
       <sub>ИИ-агенты Mac (Claude Code, Codex, Antigravity, Claude Desktop) через MCP</sub><br><br>
       <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fagents-version.json" alt="Версия">
       <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=%D1%81%D0%BA%D0%B0%D1%87%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fagents-downloads.json" alt="Скачивания"><br><br>
-      <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/agents-v4.1.1/MindNotes-Agents-4.1.1.dmg"><!--dl:agents--><img src=".github/assets/download-agents-ru.svg" alt="Скачать плагин Агенты" height="48"></a>
+      <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/agents-v4.2.0/MindNotes-Agents-4.2.0.dmg"><!--dl:agents--><img src=".github/assets/download-agents-ru.svg" alt="Скачать плагин Агенты" height="48"></a>
     </td>
   </tr>
 </table>
