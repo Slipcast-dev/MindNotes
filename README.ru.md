@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Slipcast-dev/MindNotes/stargazers"><img src="https://img.shields.io/github/stars/Slipcast-dev/MindNotes?style=flat-square&logo=github&label=%D0%97%D0%B2%D1%91%D0%B7%D0%B4%D1%8B&color=E9DFC8&labelColor=1B1220" alt="Звёзды"></a>
+  <a href="https://github.com/Slipcast-dev/MindNotes"><img src="https://img.shields.io/github/stars/Slipcast-dev/MindNotes?style=flat-square&logo=github&label=%D0%97%D0%B2%D1%91%D0%B7%D0%B4%D1%8B&color=E9DFC8&labelColor=1B1220" alt="Звёзды"></a>
   <a href="https://github.com/Slipcast-dev/MindNotes/releases"><img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&logo=icloud&logoColor=white&label=%D0%A1%D0%BA%D0%B0%D1%87%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Ftotal-downloads.json" alt="Всего скачиваний"></a>
   <a href="https://github.com/Slipcast-dev/MindNotes/releases/latest"><img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=MindNotes&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fapp-version.json" alt="Последняя версия"></a>
   <img src="https://img.shields.io/badge/macOS-15%2B-2A1630?style=flat-square&logo=apple&logoColor=white&labelColor=1B1220" alt="macOS 15+">

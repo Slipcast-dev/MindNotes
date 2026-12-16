@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Slipcast-dev/MindNotes/stargazers"><img src="https://img.shields.io/github/stars/Slipcast-dev/MindNotes?style=flat-square&logo=github&label=Stars&color=E9DFC8&labelColor=1B1220" alt="Stars"></a>
+  <a href="https://github.com/Slipcast-dev/MindNotes"><img src="https://img.shields.io/github/stars/Slipcast-dev/MindNotes?style=flat-square&logo=github&label=Stars&color=E9DFC8&labelColor=1B1220" alt="Stars"></a>
   <a href="https://github.com/Slipcast-dev/MindNotes/releases"><img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&logo=icloud&logoColor=white&label=Downloads&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Ftotal-downloads.json" alt="Total downloads"></a>
   <a href="https://github.com/Slipcast-dev/MindNotes/releases/latest"><img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=MindNotes&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fapp-version.json" alt="Latest version"></a>
   <img src="https://img.shields.io/badge/macOS-15%2B-2A1630?style=flat-square&logo=apple&logoColor=white&labelColor=1B1220" alt="macOS 15+">
