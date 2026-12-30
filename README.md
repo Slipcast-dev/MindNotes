@@ -22,7 +22,7 @@
 <p align="center">
   <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/v5.0/MindNotes-5.0.dmg"><!--dl:app--><img src=".github/assets/download-app.svg" alt="Download MindNotes for Mac" height="56"></a>
   &nbsp;
-  <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/ipad-v5.0/MindNotes-iPad-5.0.ipa"><!--dl:ipad--><img src=".github/assets/download-ipad.svg" alt="Download MindNotes for iPad" height="56"></a>
+  <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/ipad-v4.2.1/MindNotes-iPad-4.2.1.ipa"><!--dl:ipad--><img src=".github/assets/download-ipad.svg" alt="Download MindNotes for iPad" height="56"></a>
   &nbsp;
   <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/iphone-v5.0/MindNotes-iPhone-5.0.ipa"><!--dl:iphone--><img src=".github/assets/download-iphone.svg" alt="Download MindNotes for iPhone" height="56"></a>
 </p>
@@ -57,7 +57,7 @@ The Mac app and MindNotes Web Clipper come as a `.dmg`, the iPad and iPhone apps
       <sub>Apple Pencil, syncs with the Mac</sub><br><br>
       <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=version&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fipad-version.json" alt="Version">
       <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=downloads&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fipad-downloads.json" alt="Downloads"><br><br>
-      <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/ipad-v5.0/MindNotes-iPad-5.0.ipa"><!--dl:ipad--><img src=".github/assets/download-ipad.svg" alt="Download MindNotes for iPad" height="48"></a>
+      <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/ipad-v4.2.1/MindNotes-iPad-4.2.1.ipa"><!--dl:ipad--><img src=".github/assets/download-ipad.svg" alt="Download MindNotes for iPad" height="48"></a>
     </td>
   </tr>
   <tr>
