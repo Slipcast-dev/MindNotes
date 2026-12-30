@@ -1,5 +1,5 @@
 <p align="center">
-  <img src=".github/assets/banner-ru.svg" alt="MindNotes — личная база знаний для Mac" width="100%">
+  <img src=".github/assets/banner-ru.svg" alt="MindNotes 5.0 — база знаний для Mac, iPad и iPhone" width="100%">
 </p>
 
 <p align="center">
@@ -15,8 +15,8 @@
 <p align="center"><a href="README.md">English</a> · <b>Русский</b></p>
 
 <p align="center">
-  Личная локальная база знаний для Mac: страницы, блочный редактор, поиск, ссылки и базы данных в стиле Notion.<br>
-  Данные остаются на этом Mac, аккаунт не нужен.
+  Личная локальная база знаний для Mac, iPad и iPhone: страницы, блочный редактор, поиск, ссылки и базы данных в стиле Notion.<br>
+  Данные остаются у вас, аккаунт не нужен.
 </p>
 
 <p align="center">
@@ -29,9 +29,12 @@
 
 ---
 
-## ⬇️ Скачать
+## ⬇️ Скачать — версия 5.0
 
-Скачайте актуальное приложение Mac или плагин в формате `.dmg`, либо приложение для iPad или iPhone в формате `.ipa`.
+Приложение для Mac и MindNotes Web Clipper — образы `.dmg`, приложения для iPad и iPhone — файлы `.ipa`. Нужна 4.2? Смотрите [Старые версии](#старые-версии).
+
+> [!IMPORTANT]
+> **Плагины «MindNotes GitHub» и «MindNotes Agents» начиная с MindNotes 5.0 встроены в само приложение.** Отдельно они больше не выпускаются и не обновляются: 4.2.0 — их последняя отдельная версия. Теперь они обновляются вместе с MindNotes, а установленные копии переезжают внутрь приложения сами, со связями, ключами и подключёнными агентами. MindNotes Web Clipper по-прежнему скачивается и обновляется отдельно.
 
 <div align="center">
 
@@ -68,10 +71,10 @@
     </td>
   </tr>
   <tr>
-    <th align="center" colspan="2">🧩 Плагины <sub>(нужна MindNotes для Mac)</sub></th>
+    <th align="center" colspan="2">🧩 Плагин <sub>(скачивается отдельно, нужна MindNotes для Mac)</sub></th>
   </tr>
   <tr>
-    <td align="center" width="50%" valign="top">
+    <td align="center" colspan="2" valign="top">
       <img src=".github/assets/icon-webclipper.svg" width="72" alt=""><br>
       <b>MindNotes Web Clipper</b><br>
       <sub>Сохранение страниц из Chrome и Safari</sub><br><br>
@@ -79,33 +82,48 @@
       <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=%D1%81%D0%BA%D0%B0%D1%87%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fwebclipper-downloads.json" alt="Скачивания"><br><br>
       <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/webclipper-v5.0/MindNotes-Web-Clipper-5.0.dmg"><!--dl:webclipper--><img src=".github/assets/download-webclipper-ru.svg" alt="Скачать MindNotes Web Clipper" height="48"></a>
     </td>
-    <td align="center" width="50%" valign="top">
-      <img src=".github/assets/icon-github.png" width="72" alt=""><br>
-      <b>MindNotes GitHub</b><br>
-      <sub>Синхронизация раздела с репозиторием</sub><br><br>
-      <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fgithub-version.json" alt="Версия">
-      <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=%D1%81%D0%BA%D0%B0%D1%87%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fgithub-downloads.json" alt="Скачивания"><br><br>
-      <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/github-v4.2.0/MindNotes-GitHub-4.2.0.dmg"><!--dl:github--><img src=".github/assets/download-github-ru.svg" alt="Скачать MindNotes GitHub" height="48"></a>
-    </td>
   </tr>
   <tr>
-    <td align="center" colspan="2" valign="top">
-      <img src=".github/assets/icon-agents.png" width="72" alt=""><br>
+    <th align="center" colspan="2">📦 Уже внутри MindNotes для Mac 5.0 — скачивать не нужно</th>
+  </tr>
+  <tr>
+    <td align="center" width="50%" valign="top">
+      <img src=".github/assets/icon-github.png" width="56" alt=""><br>
+      <b>MindNotes GitHub</b><br>
+      <sub>Настройки → Подключения и расширения</sub>
+    </td>
+    <td align="center" width="50%" valign="top">
+      <img src=".github/assets/icon-agents.png" width="56" alt=""><br>
       <b>MindNotes Agents</b><br>
-      <sub>ИИ-агенты Mac (Claude Code, Codex, Antigravity, Claude Desktop) через MCP</sub><br><br>
-      <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fagents-version.json" alt="Версия">
-      <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=%D1%81%D0%BA%D0%B0%D1%87%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fagents-downloads.json" alt="Скачивания"><br><br>
-      <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/agents-v4.2.0/MindNotes-Agents-4.2.0.dmg"><!--dl:agents--><img src=".github/assets/download-agents-ru.svg" alt="Скачать плагин Агенты" height="48"></a>
+      <sub>Настройки → Доступ агентов → Подключить</sub>
     </td>
   </tr>
 </table>
 
 </div>
 
-**Системные требования.** Mac на Apple Silicon с macOS 15 Sequoia или новее. Для iPad нужна iPadOS 18 или новее. Для iPhone нужна iOS 26 или новее на iPhone 12 и новее либо iPhone SE третьего поколения. Текущая версия MindNotes для Mac поддерживает все три плагина и синхронизацию всего пространства через GitHub.
+**Системные требования.** Mac на Apple Silicon с macOS 15 Sequoia или новее. Для iPad нужна iPadOS 18 или новее. Для iPhone нужна iOS 26 или новее на iPhone 12 и новее либо iPhone SE третьего поколения.
+
 **Обновления.** MindNotes для Mac проверяет обновления приложения и плагинов. На iPad и iPhone установите новый IPA тем же способом подписи.
-Прошлые версии и описания изменений — на странице [Releases](https://github.com/Slipcast-dev/MindNotes/releases)
-(приложение — `v…`, iPad — `ipad-v…`, iPhone — `iphone-v…`, MindNotes Web Clipper — `webclipper-v…`, MindNotes GitHub — `github-v…`, Агенты — `agents-v…`).
+
+Описания изменений — на странице [Releases](https://github.com/Slipcast-dev/MindNotes/releases).
+
+**Обновляйте все устройства вместе.** Поставьте 5.0 на Mac, iPad и iPhone. Версия 4.2.1 продолжит обмен с 5.0, но не покажет смарт-папки и графы, а после первой общей папки остановит обмен, пока её не обновить; данные при этом целы. Вернуться на 4.2.1 можно только из резервной копии, сделанной до обновления.
+
+---
+
+## Старые версии
+
+Это предыдущие выпуски. Они остаются доступными, но больше не обновляются; для новой установки берите 5.0 выше.
+
+| Программа | Версия | Файл | Примечание |
+|---|---|---|---|
+| MindNotes для Mac | 4.2.1 | [MindNotes-4.2.1.dmg](https://github.com/Slipcast-dev/MindNotes/releases/download/v4.2.1/MindNotes-4.2.1.dmg) | Предыдущая версия |
+| MindNotes для iPad | 4.2.1 | [MindNotes-iPad-4.2.1.ipa](https://github.com/Slipcast-dev/MindNotes/releases/download/ipad-v4.2.1/MindNotes-iPad-4.2.1.ipa) | Предыдущая версия |
+| MindNotes для iPhone | 4.2.1 | [MindNotes-iPhone-4.2.1.ipa](https://github.com/Slipcast-dev/MindNotes/releases/download/iphone-v4.2.1/MindNotes-iPhone-4.2.1.ipa) | Предыдущая версия |
+| MindNotes Web Clipper | 4.2.0 | [MindNotes-Web-Clipper-4.2.0.dmg](https://github.com/Slipcast-dev/MindNotes/releases/download/webclipper-v4.2.0/MindNotes-Web-Clipper-4.2.0.dmg) | Предыдущая версия |
+| MindNotes GitHub | 4.2.0 | [MindNotes-GitHub-4.2.0.dmg](https://github.com/Slipcast-dev/MindNotes/releases/download/github-v4.2.0/MindNotes-GitHub-4.2.0.dmg) | **Последняя отдельная версия.** С 5.0 встроен в MindNotes. Нужен только для MindNotes 4.2.1 и старше |
+| MindNotes Agents | 4.2.0 | [MindNotes-Agents-4.2.0.dmg](https://github.com/Slipcast-dev/MindNotes/releases/download/agents-v4.2.0/MindNotes-Agents-4.2.0.dmg) | **Последняя отдельная версия.** С 5.0 встроен в MindNotes. Нужен только для MindNotes 4.2.1 и старше |
 
 ---
 
@@ -114,6 +132,12 @@
 - Страницы и подстраницы, блочный редактор, корзина, история версий с восстановлением
 - Главная с «Быстрым доступом»: закреплённые и часто открываемые страницы, папки и базы, выбор карточки правым щелчком
 - Поиск ⌘K с формами слов, частью слова и транслитом (разделы, теги, путь к странице), ссылки `[[`, обратные ссылки, избранное, теги, шаблоны и каталог из 10 готовых шаблонов (трекер привычек, дорожная карта, CRM и другие)
+- Смарт-папки по тегам и условиям, объёмный граф связей, интеллект-карты
+- Общие папки через iCloud Drive и Google Диск, роли «правка» и «просмотр»
+- Быстрое окно ⌥⌘K из любой программы: поиск, заметка, запись в базу, событие; сниппеты кода по ⌃⌥⌘S
+- Поиск внутри PDF и по значениям свойств баз, по желанию — в тексте на картинках
+- «Сохранить как сайт»: страницы с тегом — папкой с сайтом, который открывается без интернета
+- Свои виджеты на Главной, своя тема, цвет акцента, настройки с поиском
 - `@`-упоминания страниц, людей и дат с локальным напоминанием
 - Закладки с превью ссылок, встраивания (YouTube, Vimeo, Figma, Google Maps), синхронизированные блоки, колонки, цвет блока
 - Комментарии к тексту и к странице, ветки и «Решено»
@@ -128,8 +152,8 @@
 - Пароль на страницу, запись, базу или папку (пароль, Touch ID или пароль Mac)
 - Вход по паролю или Touch ID при запуске
 - Обновления автоматически или вручную; расширения для своих тем и иконок приложения; настройки едут вместе с пространством на другие свои Mac
-- «ИИ-агенты»: библиотека промптов, скиллов, инструкций, субагентов и файлов скиллов, чаты и память ваших агентов; быстрый поиск по тексту и сохранение до 50 элементов за раз; выгрузка в Claude Code и Codex, загрузка их файлов
-- Плагины с разрешениями, выпускаются отдельно (см. ниже)
+- «ИИ-агенты»: библиотека промптов, скиллов, инструкций, субагентов и файлов скиллов, чаты и память ваших агентов; быстрый поиск по тексту и сохранение до 50 элементов за раз; синхронизация с папками Claude Code, Codex и Antigravity
+- Плагины «MindNotes GitHub» и «MindNotes Agents» внутри приложения, MindNotes Web Clipper — отдельно (см. ниже)
 - Необязательный ИИ (выключен по умолчанию): «Спросить ИИ» над выделением, чат с агентом, который предлагает изменения до их применения, ответы по вашим данным — страницам, базам, комментариям и Календарю, с поиском по смыслу на этом Mac, отчёты за любой период («за час», «до обеда», «за неделю») по сделанному, созданному и изменённому, отбор страниц по тегам и датам, ИИ-свойства баз; Claude, OpenAI, OpenRouter, Gemini, DeepSeek, Mistral, xAI, Groq или локальная модель через Ollama и LM Studio
 
 Интерфейс — на русском и английском.
@@ -172,8 +196,8 @@ Apple ID через [Sideloadly](https://sideloadly.io) или [AltStore](https:
 
 ## 🧩 Плагины
 
-Плагины скачиваются отдельно и добавляют MindNotes новые возможности. При установке каждый запрашивает разрешения,
-а дальше MindNotes сама его обновляет.
+Плагины добавляют MindNotes новые возможности и спрашивают разрешения при включении. С версии 5.0 «MindNotes GitHub» и
+«MindNotes Agents» лежат внутри приложения и обновляются вместе с ним; MindNotes Web Clipper скачивается отдельно, и MindNotes сама его обновляет.
 
 ### <img src=".github/assets/icon-webclipper.svg" width="28" align="top" alt=""> MindNotes Web Clipper
 
@@ -189,7 +213,7 @@ Apple ID через [Sideloadly](https://sideloadly.io) или [AltStore](https:
 страницы уходят на GitHub в Markdown **одним коммитом** за синхронизацию, а правки текста с GitHub возвращаются в текстовые блоки.
 Картинки, таблицы и другие блоки с GitHub не меняются; закрытые паролем страницы никогда не отправляются.
 
-Откройте установщик из `.dmg`: он добавит плагин в MindNotes, а та покажет разрешения для подтверждения.
+**Встроен с MindNotes 5.0:** включите его в «Настройки → Подключения и расширения». Отдельный установщик 4.2.0 нужен только для MindNotes 4.2.1 и старше.
 
 ### <img src=".github/assets/icon-agents.png" width="28" align="top" alt=""> MindNotes Agents
 
@@ -199,8 +223,7 @@ Apple ID через [Sideloadly](https://sideloadly.io) или [AltStore](https:
 Подходит и подписка агента, и ключ API. Закрытые паролем страницы не видны.
 Наберите `@mindnotes` в сообщении агенту, и он сразу подключится, например `@mindnotes найди заметку про отпуск`.
 
-Скачивать обычно не нужно: в MindNotes откройте «Настройки → ИИ → Агенты (MCP)» и нажмите «Подключить» — MindNotes сама
-поставит плагин и пропишет его в выбранных агентах. В выпуске также есть `MindNotes.mcpb` для Claude Desktop.
+**Встроен с MindNotes 5.0:** откройте «Настройки → Доступ агентов» и нажмите «Подключить». Отдельный установщик 4.2.0 нужен только для MindNotes 4.2.1 и старше.
 
 ---
 
