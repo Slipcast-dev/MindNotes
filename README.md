@@ -24,7 +24,7 @@
   &nbsp;
   <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/ipad-v5.0/MindNotes-iPad-5.0.ipa"><!--dl:ipad--><img src=".github/assets/download-ipad.svg" alt="Download MindNotes for iPad" height="56"></a>
   &nbsp;
-  <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/iphone-v4.2.1/MindNotes-iPhone-4.2.1.ipa"><!--dl:iphone--><img src=".github/assets/download-iphone.svg" alt="Download MindNotes for iPhone" height="56"></a>
+  <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/iphone-v5.0/MindNotes-iPhone-5.0.ipa"><!--dl:iphone--><img src=".github/assets/download-iphone.svg" alt="Download MindNotes for iPhone" height="56"></a>
 </p>
 
 ---
@@ -67,7 +67,7 @@ The Mac app and MindNotes Web Clipper come as a `.dmg`, the iPad and iPhone apps
       <sub>Lock Screen widgets, syncs with Mac and iPad</sub><br><br>
       <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=version&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fiphone-version.json" alt="Version">
       <img src="https://img.shields.io/endpoint?style=flat-square&labelColor=1B1220&label=downloads&url=https%3A%2F%2Fraw.githubusercontent.com%2FSlipcast-dev%2FMindNotes%2Fbadges%2Fiphone-downloads.json" alt="Downloads"><br><br>
-      <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/iphone-v4.2.1/MindNotes-iPhone-4.2.1.ipa"><!--dl:iphone--><img src=".github/assets/download-iphone.svg" alt="Download MindNotes for iPhone" height="48"></a>
+      <a href="https://github.com/Slipcast-dev/MindNotes/releases/download/iphone-v5.0/MindNotes-iPhone-5.0.ipa"><!--dl:iphone--><img src=".github/assets/download-iphone.svg" alt="Download MindNotes for iPhone" height="48"></a>
     </td>
   </tr>
   <tr>
