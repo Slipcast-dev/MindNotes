@@ -137,7 +137,7 @@ These are the previous releases. They stay available but no longer get updates; 
 - Quick Window ⌥⌘K from any app: search, a note, a database record, an event; code snippets with ⌃⌥⌘S
 - Search inside PDFs and in database property values, optionally in text on images
 - Save as Website: tagged pages become a folder with a site that opens without the internet
-- Your own Home widgets, your own theme, an accent color, searchable settings
+- Your own Home widgets, [your own theme](THEMES.md), an accent color, searchable settings
 - `@`-mentions of pages, people and dates with local reminders
 - Bookmarks with link previews, embeds (YouTube, Vimeo, Figma, Google Maps), synced blocks, columns, block colours
 - Comments on text and pages, with threads and “Resolved”
@@ -159,6 +159,8 @@ These are the previous releases. They stay available but no longer get updates; 
 The interface is available in English and Russian.
 
 **Install:** open `MindNotes-<version>.dmg` and drag MindNotes to Applications.
+
+**Your own theme:** [how to make a theme file, add it and choose it](THEMES.md).
 
 ---
 
