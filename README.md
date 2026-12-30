@@ -238,6 +238,6 @@ Every release has `SHA256SUMS.txt`. In Terminal, in the folder with the download
 shasum -a 256 -c SHA256SUMS.txt --ignore-missing
 ```
 
-This repository holds releases only; the source code is private.
+This repository is the public download page for MindNotes.
 
 © 2026 Slipcast-dev. All rights reserved, see [LICENSE](LICENSE).

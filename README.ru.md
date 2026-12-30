@@ -237,6 +237,6 @@ Apple ID через [Sideloadly](https://sideloadly.io) или [AltStore](https:
 shasum -a 256 -c SHA256SUMS.txt --ignore-missing
 ```
 
-В этом репозитории только выпуски; исходный код закрыт.
+Это публичная витрина выпусков MindNotes.
 
 © 2026 Slipcast-dev. Все права защищены, см. [LICENSE](LICENSE).
